@@ -1,0 +1,4844 @@
+digraph {
+	graph [size="392.4,392.4"]
+	node [align=left fontname=monospace fontsize=10 height=0.2 ranksep=0.1 shape=box style=filled]
+	2167519550176 [label="
+ (32, 19)" fillcolor=darkolivegreen1]
+	2167419054560 -> 2167519554896 [dir=none]
+	2167519554896 [label="mat1
+ (32, 256)" fillcolor=orange]
+	2167419054560 -> 2167440171696 [dir=none]
+	2167440171696 [label="mat2
+ (256, 19)" fillcolor=orange]
+	2167419054560 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :      (32, 256)
+mat1_sym_strides:       (256, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :      (256, 19)
+mat2_sym_strides:       (1, 256)"]
+	2167519475360 -> 2167419054560
+	2162574816864 [label="classifier.bias
+ (19)" fillcolor=lightblue]
+	2162574816864 -> 2167519475360
+	2167519475360 [label=AccumulateGrad]
+	2167519475408 -> 2167419054560
+	2167519475408 [label="MeanBackward1
+-----------------------------
+dim           :          (0,)
+keepdim       :         False
+self_sym_numel:        327680
+self_sym_sizes: (40, 32, 256)"]
+	2167519475504 -> 2167519475408
+	2167519475504 -> 2162574817184 [dir=none]
+	2162574817184 [label="bias
+ (256)" fillcolor=orange]
+	2167519475504 -> 2167440170096 [dir=none]
+	2167440170096 [label="input
+ (40, 32, 256)" fillcolor=orange]
+	2167519475504 -> 2167519662384 [dir=none]
+	2167519662384 [label="result1
+ (40, 32, 1)" fillcolor=orange]
+	2167519475504 -> 2167519662704 [dir=none]
+	2167519662704 [label="result2
+ (40, 32, 1)" fillcolor=orange]
+	2167519475504 -> 2162643994416 [dir=none]
+	2162643994416 [label="weight
+ (256)" fillcolor=orange]
+	2167519475504 [label="NativeLayerNormBackward0
+--------------------------------
+bias            : [saved tensor]
+input           : [saved tensor]
+normalized_shape:         (256,)
+result1         : [saved tensor]
+result2         : [saved tensor]
+weight          : [saved tensor]"]
+	2167519471952 -> 2167519475504
+	2167519471952 [label="AddBackward0
+------------
+alpha: 1"]
+	2167519475792 -> 2167519471952
+	2167519475792 -> 2162574803344 [dir=none]
+	2162574803344 [label="bias
+ (256)" fillcolor=orange]
+	2167519475792 -> 2167519559376 [dir=none]
+	2167519559376 [label="input
+ (40, 32, 256)" fillcolor=orange]
+	2167519475792 -> 2167519663024 [dir=none]
+	2167519663024 [label="result1
+ (40, 32, 1)" fillcolor=orange]
+	2167519475792 -> 2167519662864 [dir=none]
+	2167519662864 [label="result2
+ (40, 32, 1)" fillcolor=orange]
+	2167519475792 -> 2162574812704 [dir=none]
+	2162574812704 [label="weight
+ (256)" fillcolor=orange]
+	2167519475792 [label="NativeLayerNormBackward0
+--------------------------------
+bias            : [saved tensor]
+input           : [saved tensor]
+normalized_shape:         (256,)
+result1         : [saved tensor]
+result2         : [saved tensor]
+weight          : [saved tensor]"]
+	2167519475840 -> 2167519475792
+	2167519475840 [label="AddBackward0
+------------
+alpha: 1"]
+	2167519476272 -> 2167519475840
+	2167519476272 -> 2162574813344 [dir=none]
+	2162574813344 [label="bias
+ (256)" fillcolor=orange]
+	2167519476272 -> 2167519559296 [dir=none]
+	2167519559296 [label="input
+ (40, 32, 256)" fillcolor=orange]
+	2167519476272 -> 2167519663424 [dir=none]
+	2167519663424 [label="result1
+ (40, 32, 1)" fillcolor=orange]
+	2167519476272 -> 2167519663344 [dir=none]
+	2167519663344 [label="result2
+ (40, 32, 1)" fillcolor=orange]
+	2167519476272 -> 2162574803424 [dir=none]
+	2162574803424 [label="weight
+ (256)" fillcolor=orange]
+	2167519476272 [label="NativeLayerNormBackward0
+--------------------------------
+bias            : [saved tensor]
+input           : [saved tensor]
+normalized_shape:         (256,)
+result1         : [saved tensor]
+result2         : [saved tensor]
+weight          : [saved tensor]"]
+	2167519476224 -> 2167519476272
+	2167519476224 [label="AddBackward0
+------------
+alpha: 1"]
+	2167519476368 -> 2167519476224
+	2167519476368 -> 2162574805184 [dir=none]
+	2162574805184 [label="bias
+ (256)" fillcolor=orange]
+	2167519476368 -> 2167519554656 [dir=none]
+	2167519554656 [label="input
+ (40, 32, 256)" fillcolor=orange]
+	2167519476368 -> 2167519663264 [dir=none]
+	2167519663264 [label="result1
+ (40, 32, 1)" fillcolor=orange]
+	2167519476368 -> 2167519663664 [dir=none]
+	2167519663664 [label="result2
+ (40, 32, 1)" fillcolor=orange]
+	2167519476368 -> 2162574813664 [dir=none]
+	2162574813664 [label="weight
+ (256)" fillcolor=orange]
+	2167519476368 [label="NativeLayerNormBackward0
+--------------------------------
+bias            : [saved tensor]
+input           : [saved tensor]
+normalized_shape:         (256,)
+result1         : [saved tensor]
+result2         : [saved tensor]
+weight          : [saved tensor]"]
+	2167519476656 -> 2167519476368
+	2167519476656 [label="AddBackward0
+------------
+alpha: 1"]
+	2167519476848 -> 2167519476656
+	2167519476848 -> 2162574805264 [dir=none]
+	2162574805264 [label="bias
+ (256)" fillcolor=orange]
+	2167519476848 -> 2167519554576 [dir=none]
+	2167519554576 [label="input
+ (40, 32, 256)" fillcolor=orange]
+	2167519476848 -> 2167519663584 [dir=none]
+	2167519663584 [label="result1
+ (40, 32, 1)" fillcolor=orange]
+	2167519476848 -> 2167519663984 [dir=none]
+	2167519663984 [label="result2
+ (40, 32, 1)" fillcolor=orange]
+	2167519476848 -> 2162574814944 [dir=none]
+	2162574814944 [label="weight
+ (256)" fillcolor=orange]
+	2167519476848 [label="NativeLayerNormBackward0
+--------------------------------
+bias            : [saved tensor]
+input           : [saved tensor]
+normalized_shape:         (256,)
+result1         : [saved tensor]
+result2         : [saved tensor]
+weight          : [saved tensor]"]
+	2167519476800 -> 2167519476848
+	2167519476800 [label="AddBackward0
+------------
+alpha: 1"]
+	2167519477184 -> 2167519476800
+	2167519477184 -> 2162574807584 [dir=none]
+	2162574807584 [label="bias
+ (256)" fillcolor=orange]
+	2167519477184 -> 2167519549936 [dir=none]
+	2167519549936 [label="input
+ (40, 32, 256)" fillcolor=orange]
+	2167519477184 -> 2167519663904 [dir=none]
+	2167519663904 [label="result1
+ (40, 32, 1)" fillcolor=orange]
+	2167519477184 -> 2167519664304 [dir=none]
+	2167519664304 [label="result2
+ (40, 32, 1)" fillcolor=orange]
+	2167519477184 -> 2162574805504 [dir=none]
+	2162574805504 [label="weight
+ (256)" fillcolor=orange]
+	2167519477184 [label="NativeLayerNormBackward0
+--------------------------------
+bias            : [saved tensor]
+input           : [saved tensor]
+normalized_shape:         (256,)
+result1         : [saved tensor]
+result2         : [saved tensor]
+weight          : [saved tensor]"]
+	2167519477136 -> 2167519477184
+	2167519477136 [label="AddBackward0
+------------
+alpha: 1"]
+	2167519477520 -> 2167519477136
+	2167519477520 -> 2162574816224 [dir=none]
+	2162574816224 [label="bias
+ (256)" fillcolor=orange]
+	2167519477520 -> 2167519549856 [dir=none]
+	2167519549856 [label="input
+ (40, 32, 256)" fillcolor=orange]
+	2167519477520 -> 2167519664224 [dir=none]
+	2167519664224 [label="result1
+ (40, 32, 1)" fillcolor=orange]
+	2167519477520 -> 2167519664624 [dir=none]
+	2167519664624 [label="result2
+ (40, 32, 1)" fillcolor=orange]
+	2167519477520 -> 2162574816384 [dir=none]
+	2162574816384 [label="weight
+ (256)" fillcolor=orange]
+	2167519477520 [label="NativeLayerNormBackward0
+--------------------------------
+bias            : [saved tensor]
+input           : [saved tensor]
+normalized_shape:         (256,)
+result1         : [saved tensor]
+result2         : [saved tensor]
+weight          : [saved tensor]"]
+	2167519475552 -> 2167519477520
+	2167519475552 [label="AddBackward0
+------------
+alpha: 1"]
+	2167519609040 -> 2167519475552
+	2167519609040 -> 2162574817104 [dir=none]
+	2162574817104 [label="bias
+ (256)" fillcolor=orange]
+	2167519609040 -> 2167519544976 [dir=none]
+	2167519544976 [label="input
+ (40, 32, 256)" fillcolor=orange]
+	2167519609040 -> 2167519664544 [dir=none]
+	2167519664544 [label="result1
+ (40, 32, 1)" fillcolor=orange]
+	2167519609040 -> 2167519664944 [dir=none]
+	2167519664944 [label="result2
+ (40, 32, 1)" fillcolor=orange]
+	2167519609040 -> 2162574807424 [dir=none]
+	2162574807424 [label="weight
+ (256)" fillcolor=orange]
+	2167519609040 [label="NativeLayerNormBackward0
+--------------------------------
+bias            : [saved tensor]
+input           : [saved tensor]
+normalized_shape:         (256,)
+result1         : [saved tensor]
+result2         : [saved tensor]
+weight          : [saved tensor]"]
+	2167519609184 -> 2167519609040
+	2167519609184 [label="AddBackward0
+------------
+alpha: 1"]
+	2167519609328 -> 2167519609184
+	2167519609328 -> 2162574807984 [dir=none]
+	2162574807984 [label="bias
+ (256)" fillcolor=orange]
+	2167519609328 -> 2163898906688 [dir=none]
+	2163898906688 [label="input
+ (40, 32, 256)" fillcolor=orange]
+	2167519609328 -> 2167519664864 [dir=none]
+	2167519664864 [label="result1
+ (40, 32, 1)" fillcolor=orange]
+	2167519609328 -> 2167519665264 [dir=none]
+	2167519665264 [label="result2
+ (40, 32, 1)" fillcolor=orange]
+	2167519609328 -> 2162574807744 [dir=none]
+	2162574807744 [label="weight
+ (256)" fillcolor=orange]
+	2167519609328 [label="NativeLayerNormBackward0
+--------------------------------
+bias            : [saved tensor]
+input           : [saved tensor]
+normalized_shape:         (256,)
+result1         : [saved tensor]
+result2         : [saved tensor]
+weight          : [saved tensor]"]
+	2167519609280 -> 2167519609328
+	2167519609280 [label="AddBackward0
+------------
+alpha: 1"]
+	2167519475888 -> 2167519609280
+	2167519475888 [label="AddBackward0
+------------
+alpha: 1"]
+	2167519609568 -> 2167519475888
+	2167519609568 [label="TransposeBackward0
+------------------
+dim0: 0
+dim1: 1"]
+	2167518537008 -> 2167519609568
+	2167518537008 [label="ViewBackward0
+---------------------------
+self_sym_sizes: (1280, 256)"]
+	2167519609616 -> 2167518537008
+	2167519609616 -> 2167519665184 [dir=none]
+	2167519665184 [label="mat1
+ (1280, 256)" fillcolor=orange]
+	2167519609616 -> 2167519665664 [dir=none]
+	2167519665664 [label="mat2
+ (256, 256)" fillcolor=orange]
+	2167519609616 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :    (1280, 256)
+mat1_sym_strides:       (256, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :     (256, 256)
+mat2_sym_strides:       (1, 256)"]
+	2167519609904 -> 2167519609616
+	2162574887104 [label="input_linear.bias
+ (256)" fillcolor=lightblue]
+	2162574887104 -> 2167519609904
+	2167519609904 [label=AccumulateGrad]
+	2167519608992 -> 2167519609616
+	2167519608992 [label="ViewBackward0
+-----------------------------
+self_sym_sizes: (32, 40, 256)"]
+	2167519610192 -> 2167519608992
+	2167519610192 -> 2162574887424 [dir=none]
+	2162574887424 [label="bias
+ (256)" fillcolor=orange]
+	2167519610192 -> 2167425292384 [dir=none]
+	2167425292384 [label="input
+ (32, 40, 256)" fillcolor=orange]
+	2167519610192 -> 2167519666224 [dir=none]
+	2167519666224 [label="result1
+ (32, 40, 1)" fillcolor=orange]
+	2167519610192 -> 2167519666144 [dir=none]
+	2167519666144 [label="result2
+ (32, 40, 1)" fillcolor=orange]
+	2167519610192 -> 2162574887584 [dir=none]
+	2162574887584 [label="weight
+ (256)" fillcolor=orange]
+	2167519610192 [label="NativeLayerNormBackward0
+--------------------------------
+bias            : [saved tensor]
+input           : [saved tensor]
+normalized_shape:         (256,)
+result1         : [saved tensor]
+result2         : [saved tensor]
+weight          : [saved tensor]"]
+	2167519610096 -> 2167519610192
+	2167519610096 [label="AddBackward0
+------------
+alpha: 1"]
+	2167519610432 -> 2167519610096
+	2167519610432 [label="TransposeBackward0
+------------------
+dim0: 1
+dim1: 2"]
+	2167519610384 -> 2167519610432
+	2167519610384 -> 2167424929136 [dir=none]
+	2167424929136 [label="input
+ (32, 457, 40)" fillcolor=orange]
+	2167519610384 -> 2162574888064 [dir=none]
+	2162574888064 [label="weight
+ (256, 457, 3)" fillcolor=orange]
+	2167519610384 [label="ConvolutionBackward0
+----------------------------------
+bias_sym_sizes_opt:         (256,)
+dilation          :           (1,)
+groups            :              1
+input             : [saved tensor]
+output_padding    :           (0,)
+padding           :           (1,)
+stride            :           (1,)
+transposed        :          False
+weight            : [saved tensor]"]
+	2167519610672 -> 2167519610384
+	2162574888064 [label="conv1d.weight
+ (256, 457, 3)" fillcolor=lightblue]
+	2162574888064 -> 2167519610672
+	2167519610672 [label=AccumulateGrad]
+	2167519610816 -> 2167519610384
+	2162574887744 [label="conv1d.bias
+ (256)" fillcolor=lightblue]
+	2162574887744 -> 2167519610816
+	2167519610816 [label=AccumulateGrad]
+	2167519610480 -> 2167519610096
+	2167519610480 [label="ViewBackward0
+---------------------------
+self_sym_sizes: (1280, 256)"]
+	2167519611200 -> 2167519610480
+	2167519611200 -> 2167519667184 [dir=none]
+	2167519667184 [label="mat1
+ (1280, 457)" fillcolor=orange]
+	2167519611200 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :    (1280, 457)
+mat1_sym_strides:             ()
+mat2            :           None
+mat2_sym_sizes  :     (457, 256)
+mat2_sym_strides:       (1, 457)"]
+	2167519611104 -> 2167519611200
+	2162574888144 [label="conv_residual.bias
+ (256)" fillcolor=lightblue]
+	2162574888144 -> 2167519611104
+	2167519611104 [label=AccumulateGrad]
+	2167519611152 -> 2167519611200
+	2167519611152 [label=TBackward0]
+	2167519610720 -> 2167519611152
+	2162643933760 [label="conv_residual.weight
+ (256, 457)" fillcolor=lightblue]
+	2162643933760 -> 2167519610720
+	2167519610720 [label=AccumulateGrad]
+	2167519610048 -> 2167519610192
+	2162574887584 [label="conv_norm.weight
+ (256)" fillcolor=lightblue]
+	2162574887584 -> 2167519610048
+	2167519610048 [label=AccumulateGrad]
+	2167519610144 -> 2167519610192
+	2162574887424 [label="conv_norm.bias
+ (256)" fillcolor=lightblue]
+	2162574887424 -> 2167519610144
+	2167519610144 [label=AccumulateGrad]
+	2167519609760 -> 2167519609616
+	2167519609760 [label=TBackward0]
+	2167519610624 -> 2167519609760
+	2162574887264 [label="input_linear.weight
+ (256, 256)" fillcolor=lightblue]
+	2162574887264 -> 2167519610624
+	2167519610624 [label=AccumulateGrad]
+	2167519609664 -> 2167519609280
+	2167519609664 [label="TransposeBackward0
+------------------
+dim0: 1
+dim1: 0"]
+	2163778803104 -> 2167519609664
+	2163778803104 [label="ViewBackward0
+---------------------------
+self_sym_sizes: (1280, 256)"]
+	2167519610528 -> 2163778803104
+	2167519610528 -> 2167519544496 [dir=none]
+	2167519544496 [label="mat1
+ (1280, 256)" fillcolor=orange]
+	2167519610528 -> 2167519668864 [dir=none]
+	2167519668864 [label="mat2
+ (256, 256)" fillcolor=orange]
+	2167519610528 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :    (1280, 256)
+mat1_sym_strides:       (256, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :     (256, 256)
+mat2_sym_strides:       (1, 256)"]
+	2167519610336 -> 2167519610528
+	2162574816624 [label="transformer_encoder.layers.0.self_attn.out_proj.bias
+ (256)" fillcolor=lightblue]
+	2162574816624 -> 2167519610336
+	2167519610336 [label=AccumulateGrad]
+	2167519610576 -> 2167519610528
+	2167519610576 [label="ViewBackward0
+-------------------------------
+self_sym_sizes: (32, 40, 8, 32)"]
+	2167519610288 -> 2167519610576
+	2167519610288 [label=CloneBackward0]
+	2167519610768 -> 2167519610288
+	2167519610768 [label="PermuteBackward0
+------------------
+dims: (2, 0, 1, 3)"]
+	2167519610240 -> 2167519610768
+	2167519610240 -> 2167519544736 [dir=none]
+	2167519544736 [label="key
+ (40, 8, 32, 32)" fillcolor=orange]
+	2167519610240 -> 2167519669744 [dir=none]
+	2167519669744 [label="log_sumexp
+ (40, 8, 32)" fillcolor=orange]
+	2167519610240 -> 2167519669184 [dir=none]
+	2167519669184 [label="output
+ (40, 8, 32, 32)" fillcolor=orange]
+	2167519610240 -> 2167519669904 [dir=none]
+	2167519669904 [label="philox_offset
+ ()" fillcolor=orange]
+	2167519610240 -> 2167519669824 [dir=none]
+	2167519669824 [label="philox_seed
+ ()" fillcolor=orange]
+	2167519610240 -> 2167519544576 [dir=none]
+	2167519544576 [label="query
+ (40, 8, 32, 32)" fillcolor=orange]
+	2167519610240 -> 2167519544656 [dir=none]
+	2167519544656 [label="value
+ (40, 8, 32, 32)" fillcolor=orange]
+	2167519610240 [label="ScaledDotProductEfficientAttentionBackward0
+-------------------------------------------
+attn_bias    :           None
+dropout_p    :            0.0
+is_causal    :          False
+key          : [saved tensor]
+log_sumexp   : [saved tensor]
+output       : [saved tensor]
+philox_offset: [saved tensor]
+philox_seed  : [saved tensor]
+query        : [saved tensor]
+scale        :           None
+value        : [saved tensor]"]
+	2167519611344 -> 2167519610240
+	2167519611344 [label="ViewBackward0
+-----------------------------
+self_sym_sizes: (320, 32, 32)"]
+	2167519611584 -> 2167519611344
+	2167519611584 [label="TransposeBackward0
+------------------
+dim0: 0
+dim1: 1"]
+	2167519611536 -> 2167519611584
+	2167519611536 [label="ViewBackward0
+-----------------------------
+self_sym_sizes: (32, 40, 256)"]
+	2167519611392 -> 2167519611536
+	2167519611392 [label="SelectBackward0
+--------------------------------
+dim           :                0
+index         :                0
+self_sym_sizes: (3, 32, 40, 256)"]
+	2167440272800 -> 2167519611392
+	2167440272800 [label=CloneBackward0]
+	2167519612016 -> 2167440272800
+	2167519612016 [label="SqueezeBackward1
+-----------------------------------
+dim           :          4294967294
+self_sym_sizes: (3, 32, 40, 1, 256)"]
+	2167419053552 -> 2167519612016
+	2167419053552 [label="TransposeBackward0
+------------------
+dim0:          0
+dim1: 4294967294"]
+	2167519612064 -> 2167419053552
+	2167519612064 [label="UnsqueezeBackward0
+------------------
+dim: 0"]
+	2167519612112 -> 2167519612064
+	2167519612112 [label="ViewBackward0
+-----------------------------
+self_sym_sizes: (32, 40, 768)"]
+	2167519611920 -> 2167519612112
+	2167519611920 [label="ViewBackward0
+---------------------------
+self_sym_sizes: (1280, 768)"]
+	2167519612208 -> 2167519611920
+	2167519612208 -> 2167519669984 [dir=none]
+	2167519669984 [label="mat1
+ (1280, 256)" fillcolor=orange]
+	2167519612208 -> 2167519671104 [dir=none]
+	2167519671104 [label="mat2
+ (256, 768)" fillcolor=orange]
+	2167519612208 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :    (1280, 256)
+mat1_sym_strides:       (256, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :     (256, 768)
+mat2_sym_strides:       (1, 256)"]
+	2167519612448 -> 2167519612208
+	2162574808064 [label="transformer_encoder.layers.0.self_attn.in_proj_bias
+ (768)" fillcolor=lightblue]
+	2162574808064 -> 2167519612448
+	2167519612448 [label=AccumulateGrad]
+	2167519612352 -> 2167519612208
+	2167519612352 [label="ViewBackward0
+-----------------------------
+self_sym_sizes: (32, 40, 256)"]
+	2167519612592 -> 2167519612352
+	2167519612592 [label="TransposeBackward0
+------------------
+dim0: 1
+dim1: 0"]
+	2167519475888 -> 2167519612592
+	2167519611056 -> 2167519612208
+	2167519611056 [label=TBackward0]
+	2167519612400 -> 2167519611056
+	2162574808144 [label="transformer_encoder.layers.0.self_attn.in_proj_weight
+ (768, 256)" fillcolor=lightblue]
+	2162574808144 -> 2167519612400
+	2167519612400 [label=AccumulateGrad]
+	2167519610864 -> 2167519610240
+	2167519610864 [label="ViewBackward0
+-----------------------------
+self_sym_sizes: (320, 32, 32)"]
+	2167519611824 -> 2167519610864
+	2167519611824 [label="TransposeBackward0
+------------------
+dim0: 0
+dim1: 1"]
+	2167519611776 -> 2167519611824
+	2167519611776 [label="ViewBackward0
+-----------------------------
+self_sym_sizes: (32, 40, 256)"]
+	2167519612256 -> 2167519611776
+	2167519612256 [label="SelectBackward0
+--------------------------------
+dim           :                0
+index         :                1
+self_sym_sizes: (3, 32, 40, 256)"]
+	2167440272800 -> 2167519612256
+	2167519610912 -> 2167519610240
+	2167519610912 [label="ViewBackward0
+-----------------------------
+self_sym_sizes: (320, 32, 32)"]
+	2167519611872 -> 2167519610912
+	2167519611872 [label="TransposeBackward0
+------------------
+dim0: 0
+dim1: 1"]
+	2167519612160 -> 2167519611872
+	2167519612160 [label="ViewBackward0
+-----------------------------
+self_sym_sizes: (32, 40, 256)"]
+	2167519612496 -> 2167519612160
+	2167519612496 [label="SelectBackward0
+--------------------------------
+dim           :                0
+index         :                2
+self_sym_sizes: (3, 32, 40, 256)"]
+	2167440272800 -> 2167519612496
+	2167519609856 -> 2167519610528
+	2167519609856 [label=TBackward0]
+	2167519611008 -> 2167519609856
+	2162574807824 [label="transformer_encoder.layers.0.self_attn.out_proj.weight
+ (256, 256)" fillcolor=lightblue]
+	2162574807824 -> 2167519611008
+	2167519611008 [label=AccumulateGrad]
+	2167519609232 -> 2167519609328
+	2162574807744 [label="transformer_encoder.layers.0.norm1.weight
+ (256)" fillcolor=lightblue]
+	2162574807744 -> 2167519609232
+	2167519609232 [label=AccumulateGrad]
+	2167519609520 -> 2167519609328
+	2162574807984 [label="transformer_encoder.layers.0.norm1.bias
+ (256)" fillcolor=lightblue]
+	2162574807984 -> 2167519609520
+	2167519609520 [label=AccumulateGrad]
+	2167519609376 -> 2167519609184
+	2167519609376 [label="ViewBackward0
+---------------------------
+self_sym_sizes: (1280, 256)"]
+	2167519609952 -> 2167519609376
+	2167519609952 -> 2167519548896 [dir=none]
+	2167519548896 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519609952 [label="IndexPutBackward0
+---------------------------
+accumulate:           False
+indices   : [saved tensors]"]
+	2167519609712 -> 2167519609952
+	2167519609712 -> 2167519548416 [dir=none]
+	2167519548416 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519609712 [label="IndexPutBackward0
+---------------------------
+accumulate:           False
+indices   : [saved tensors]"]
+	2167519611296 -> 2167519609712
+	2167519611296 -> 2167519547936 [dir=none]
+	2167519547936 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519611296 [label="IndexPutBackward0
+---------------------------
+accumulate:           False
+indices   : [saved tensors]"]
+	2167519611728 -> 2167519611296
+	2167519611728 -> 2167519547456 [dir=none]
+	2167519547456 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519611728 [label="IndexPutBackward0
+---------------------------
+accumulate:           False
+indices   : [saved tensors]"]
+	2167519612640 -> 2167519611728
+	2167519612640 -> 2167519546976 [dir=none]
+	2167519546976 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519612640 [label="IndexPutBackward0
+---------------------------
+accumulate:           False
+indices   : [saved tensors]"]
+	2167519612784 -> 2167519612640
+	2167519612784 -> 2167519546496 [dir=none]
+	2167519546496 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519612784 [label="IndexPutBackward0
+---------------------------
+accumulate:           False
+indices   : [saved tensors]"]
+	2167519611632 -> 2167519612784
+	2167519611632 -> 2167519546016 [dir=none]
+	2167519546016 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519611632 [label="IndexPutBackward0
+---------------------------
+accumulate:           False
+indices   : [saved tensors]"]
+	2167519612928 -> 2167519611632
+	2167519612928 -> 2167519545536 [dir=none]
+	2167519545536 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519612928 [label="IndexPutBackward0
+---------------------------
+accumulate:           False
+indices   : [saved tensors]"]
+	2167519613024 -> 2167519612928
+	2167519613024 -> 2167519545696 [dir=none]
+	2167519545696 [label="other
+ (255, 1)" fillcolor=orange]
+	2167519613024 -> 2167519545776 [dir=none]
+	2167519545776 [label="self
+ (255, 256)" fillcolor=orange]
+	2167519613024 [label="MulBackward0
+---------------------
+other: [saved tensor]
+self : [saved tensor]"]
+	2167519613264 -> 2167519613024
+	2167519613264 -> 2167519545856 [dir=none]
+	2167519545856 [label="mat1
+ (255, 1024)" fillcolor=orange]
+	2167519613264 -> 2167519674768 [dir=none]
+	2167519674768 [label="mat2
+ (1024, 256)" fillcolor=orange]
+	2167519613264 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :    (255, 1024)
+mat1_sym_strides:      (1024, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (1024, 256)
+mat2_sym_strides:      (1, 1024)"]
+	2167519613456 -> 2167519613264
+	2162574806864 [label="transformer_encoder.layers.0.moe.experts.0.net.3.bias
+ (256)" fillcolor=lightblue]
+	2162574806864 -> 2167519613456
+	2167519613456 [label=AccumulateGrad]
+	2167519613168 -> 2167519613264
+	2167519613168 -> 2167519675248 [dir=none]
+	2167519675248 [label="result
+ (255, 1024)" fillcolor=orange]
+	2167519613168 [label="ReluBackward0
+----------------------
+result: [saved tensor]"]
+	2167519613504 -> 2167519613168
+	2167519613504 -> 2167519545616 [dir=none]
+	2167519545616 [label="mat1
+ (255, 256)" fillcolor=orange]
+	2167519613504 -> 2167519675488 [dir=none]
+	2167519675488 [label="mat2
+ (256, 1024)" fillcolor=orange]
+	2167519613504 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :     (255, 256)
+mat1_sym_strides:       (256, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (256, 1024)
+mat2_sym_strides:       (1, 256)"]
+	2167519613408 -> 2167519613504
+	2162574807184 [label="transformer_encoder.layers.0.moe.experts.0.net.0.bias
+ (1024)" fillcolor=lightblue]
+	2162574807184 -> 2167519613408
+	2167519613408 [label=AccumulateGrad]
+	2167519613600 -> 2167519613504
+	2167519613600 -> 2167519545536 [dir=none]
+	2167519545536 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519613600 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:     (1280, 256)"]
+	2167440513520 -> 2167519613600
+	2167440513520 [label="ViewBackward0
+-----------------------------
+self_sym_sizes: (40, 32, 256)"]
+	2167519609328 -> 2167440513520
+	2167519613552 -> 2167519613504
+	2167519613552 [label=TBackward0]
+	2167519613696 -> 2167519613552
+	2162574807264 [label="transformer_encoder.layers.0.moe.experts.0.net.0.weight
+ (1024, 256)" fillcolor=lightblue]
+	2162574807264 -> 2167519613696
+	2167519613696 [label=AccumulateGrad]
+	2167519613360 -> 2167519613264
+	2167519613360 [label=TBackward0]
+	2167519613312 -> 2167519613360
+	2162574816064 [label="transformer_encoder.layers.0.moe.experts.0.net.3.weight
+ (256, 1024)" fillcolor=lightblue]
+	2162574816064 -> 2167519613312
+	2167519613312 [label=AccumulateGrad]
+	2167519613216 -> 2167519613024
+	2167519613216 -> 2167519545536 [dir=none]
+	2167519545536 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519613216 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:       (1280, 1)"]
+	2167519613648 -> 2167519613216
+	2167519613648 -> 2167519676928 [dir=none]
+	2167519676928 [label="result
+ (1280, 1)" fillcolor=orange]
+	2167519613648 [label="SoftmaxBackward0
+----------------------
+dim   :     4294967295
+result: [saved tensor]"]
+	2167519613840 -> 2167519613648
+	2167519613840 -> 2167519545296 [dir=none]
+	2167519545296 [label="indices
+ (1280, 1)" fillcolor=orange]
+	2167519613840 [label="TopkBackward0
+------------------------------
+dim           :     4294967295
+indices       : [saved tensor]
+self_sym_sizes:      (1280, 8)"]
+	2167519613888 -> 2167519613840
+	2167519613888 -> 2167519545056 [dir=none]
+	2167519545056 [label="mat1
+ (1280, 256)" fillcolor=orange]
+	2167519613888 -> 2167519676848 [dir=none]
+	2167519676848 [label="mat2
+ (256, 8)" fillcolor=orange]
+	2167519613888 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :    (1280, 256)
+mat1_sym_strides:       (256, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :       (256, 8)
+mat2_sym_strides:       (1, 256)"]
+	2167519614080 -> 2167519613888
+	2162574807904 [label="transformer_encoder.layers.0.moe.gate.bias
+ (8)" fillcolor=lightblue]
+	2162574807904 -> 2167519614080
+	2167519614080 [label=AccumulateGrad]
+	2167440513520 -> 2167519613888
+	2167519614128 -> 2167519613888
+	2167519614128 [label=TBackward0]
+	2167519614368 -> 2167519614128
+	2162574807664 [label="transformer_encoder.layers.0.moe.gate.weight
+ (8, 256)" fillcolor=lightblue]
+	2162574807664 -> 2167519614368
+	2167519614368 [label=AccumulateGrad]
+	2167519612976 -> 2167519611632
+	2167519612976 -> 2167519546176 [dir=none]
+	2167519546176 [label="other
+ (62, 1)" fillcolor=orange]
+	2167519612976 -> 2167519546256 [dir=none]
+	2167519546256 [label="self
+ (62, 256)" fillcolor=orange]
+	2167519612976 [label="MulBackward0
+---------------------
+other: [saved tensor]
+self : [saved tensor]"]
+	2167519613984 -> 2167519612976
+	2167519613984 -> 2167519546336 [dir=none]
+	2167519546336 [label="mat1
+ (62, 1024)" fillcolor=orange]
+	2167519613984 -> 2167519677888 [dir=none]
+	2167519677888 [label="mat2
+ (1024, 256)" fillcolor=orange]
+	2167519613984 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :     (62, 1024)
+mat1_sym_strides:      (1024, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (1024, 256)
+mat2_sym_strides:      (1, 1024)"]
+	2167519614224 -> 2167519613984
+	2162574815744 [label="transformer_encoder.layers.0.moe.experts.1.net.3.bias
+ (256)" fillcolor=lightblue]
+	2162574815744 -> 2167519614224
+	2167519614224 [label=AccumulateGrad]
+	2167519613792 -> 2167519613984
+	2167519613792 -> 2167519678448 [dir=none]
+	2167519678448 [label="result
+ (62, 1024)" fillcolor=orange]
+	2167519613792 [label="ReluBackward0
+----------------------
+result: [saved tensor]"]
+	2167519614320 -> 2167519613792
+	2167519614320 -> 2167519546096 [dir=none]
+	2167519546096 [label="mat1
+ (62, 256)" fillcolor=orange]
+	2167519614320 -> 2167519678688 [dir=none]
+	2167519678688 [label="mat2
+ (256, 1024)" fillcolor=orange]
+	2167519614320 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :      (62, 256)
+mat1_sym_strides:       (256, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (256, 1024)
+mat2_sym_strides:       (1, 256)"]
+	2167519613936 -> 2167519614320
+	2162574807104 [label="transformer_encoder.layers.0.moe.experts.1.net.0.bias
+ (1024)" fillcolor=lightblue]
+	2162574807104 -> 2167519613936
+	2167519613936 [label=AccumulateGrad]
+	2167519614032 -> 2167519614320
+	2167519614032 -> 2167519546016 [dir=none]
+	2167519546016 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519614032 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:     (1280, 256)"]
+	2167440513520 -> 2167519614032
+	2167519614272 -> 2167519614320
+	2167519614272 [label=TBackward0]
+	2167519614608 -> 2167519614272
+	2162574806944 [label="transformer_encoder.layers.0.moe.experts.1.net.0.weight
+ (1024, 256)" fillcolor=lightblue]
+	2162574806944 -> 2167519614608
+	2167519614608 [label=AccumulateGrad]
+	2167519613744 -> 2167519613984
+	2167519613744 [label=TBackward0]
+	2167519614704 -> 2167519613744
+	2162574815824 [label="transformer_encoder.layers.0.moe.experts.1.net.3.weight
+ (256, 1024)" fillcolor=lightblue]
+	2162574815824 -> 2167519614704
+	2167519614704 [label=AccumulateGrad]
+	2167519613072 -> 2167519612976
+	2167519613072 -> 2167519546016 [dir=none]
+	2167519546016 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519613072 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:       (1280, 1)"]
+	2167519613648 -> 2167519613072
+	2167519612544 -> 2167519612784
+	2167519612544 -> 2167519546656 [dir=none]
+	2167519546656 [label="other
+ (70, 1)" fillcolor=orange]
+	2167519612544 -> 2167519546736 [dir=none]
+	2167519546736 [label="self
+ (70, 256)" fillcolor=orange]
+	2167519612544 [label="MulBackward0
+---------------------
+other: [saved tensor]
+self : [saved tensor]"]
+	2167519614416 -> 2167519612544
+	2167519614416 -> 2167519546816 [dir=none]
+	2167519546816 [label="mat1
+ (70, 1024)" fillcolor=orange]
+	2167519614416 -> 2167519680128 [dir=none]
+	2167519680128 [label="mat2
+ (1024, 256)" fillcolor=orange]
+	2167519614416 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :     (70, 1024)
+mat1_sym_strides:      (1024, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (1024, 256)
+mat2_sym_strides:      (1, 1024)"]
+	2167519614800 -> 2167519614416
+	2162574815984 [label="transformer_encoder.layers.0.moe.experts.2.net.3.bias
+ (256)" fillcolor=lightblue]
+	2162574815984 -> 2167519614800
+	2167519614800 [label=AccumulateGrad]
+	2167519614512 -> 2167519614416
+	2167519614512 -> 2167519680608 [dir=none]
+	2167519680608 [label="result
+ (70, 1024)" fillcolor=orange]
+	2167519614512 [label="ReluBackward0
+----------------------
+result: [saved tensor]"]
+	2167519614176 -> 2167519614512
+	2167519614176 -> 2167519546576 [dir=none]
+	2167519546576 [label="mat1
+ (70, 256)" fillcolor=orange]
+	2167519614176 -> 2167519680848 [dir=none]
+	2167519680848 [label="mat2
+ (256, 1024)" fillcolor=orange]
+	2167519614176 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :      (70, 256)
+mat1_sym_strides:       (256, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (256, 1024)
+mat2_sym_strides:       (1, 256)"]
+	2167519614752 -> 2167519614176
+	2162574807024 [label="transformer_encoder.layers.0.moe.experts.2.net.0.bias
+ (1024)" fillcolor=lightblue]
+	2162574807024 -> 2167519614752
+	2167519614752 [label=AccumulateGrad]
+	2167519614848 -> 2167519614176
+	2167519614848 -> 2167519546496 [dir=none]
+	2167519546496 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519614848 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:     (1280, 256)"]
+	2167440513520 -> 2167519614848
+	2167519614464 -> 2167519614176
+	2167519614464 [label=TBackward0]
+	2167519615088 -> 2167519614464
+	2162574806544 [label="transformer_encoder.layers.0.moe.experts.2.net.0.weight
+ (1024, 256)" fillcolor=lightblue]
+	2162574806544 -> 2167519615088
+	2167519615088 [label=AccumulateGrad]
+	2167519614656 -> 2167519614416
+	2167519614656 [label=TBackward0]
+	2167519615184 -> 2167519614656
+	2162574806464 [label="transformer_encoder.layers.0.moe.experts.2.net.3.weight
+ (256, 1024)" fillcolor=lightblue]
+	2162574806464 -> 2167519615184
+	2167519615184 [label=AccumulateGrad]
+	2167519613120 -> 2167519612544
+	2167519613120 -> 2167519546496 [dir=none]
+	2167519546496 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519613120 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:       (1280, 1)"]
+	2167519613648 -> 2167519613120
+	2167519612736 -> 2167519612640
+	2167519612736 -> 2167519547136 [dir=none]
+	2167519547136 [label="other
+ (173, 1)" fillcolor=orange]
+	2167519612736 -> 2167519547216 [dir=none]
+	2167519547216 [label="self
+ (173, 256)" fillcolor=orange]
+	2167519612736 [label="MulBackward0
+---------------------
+other: [saved tensor]
+self : [saved tensor]"]
+	2167519614896 -> 2167519612736
+	2167519614896 -> 2167519547296 [dir=none]
+	2167519547296 [label="mat1
+ (173, 1024)" fillcolor=orange]
+	2167519614896 -> 2167519682288 [dir=none]
+	2167519682288 [label="mat2
+ (1024, 256)" fillcolor=orange]
+	2167519614896 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :    (173, 1024)
+mat1_sym_strides:      (1024, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (1024, 256)
+mat2_sym_strides:      (1, 1024)"]
+	2167519615280 -> 2167519614896
+	2162574806704 [label="transformer_encoder.layers.0.moe.experts.3.net.3.bias
+ (256)" fillcolor=lightblue]
+	2162574806704 -> 2167519615280
+	2167519615280 [label=AccumulateGrad]
+	2167519615232 -> 2167519614896
+	2167519615232 -> 2167519682768 [dir=none]
+	2167519682768 [label="result
+ (173, 1024)" fillcolor=orange]
+	2167519615232 [label="ReluBackward0
+----------------------
+result: [saved tensor]"]
+	2167519614944 -> 2167519615232
+	2167519614944 -> 2167519547056 [dir=none]
+	2167519547056 [label="mat1
+ (173, 256)" fillcolor=orange]
+	2167519614944 -> 2167519683008 [dir=none]
+	2167519683008 [label="mat2
+ (256, 1024)" fillcolor=orange]
+	2167519614944 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :     (173, 256)
+mat1_sym_strides:       (256, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (256, 1024)
+mat2_sym_strides:       (1, 256)"]
+	2167519615040 -> 2167519614944
+	2162574806384 [label="transformer_encoder.layers.0.moe.experts.3.net.0.bias
+ (1024)" fillcolor=lightblue]
+	2162574806384 -> 2167519615040
+	2167519615040 [label=AccumulateGrad]
+	2167519615328 -> 2167519614944
+	2167519615328 -> 2167519546976 [dir=none]
+	2167519546976 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519615328 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:     (1280, 256)"]
+	2167440513520 -> 2167519615328
+	2167519614560 -> 2167519614944
+	2167519614560 [label=TBackward0]
+	2167519615568 -> 2167519614560
+	2162574806624 [label="transformer_encoder.layers.0.moe.experts.3.net.0.weight
+ (1024, 256)" fillcolor=lightblue]
+	2162574806624 -> 2167519615568
+	2167519615568 [label=AccumulateGrad]
+	2167519615136 -> 2167519614896
+	2167519615136 [label=TBackward0]
+	2167519615664 -> 2167519615136
+	2162574806784 [label="transformer_encoder.layers.0.moe.experts.3.net.3.weight
+ (256, 1024)" fillcolor=lightblue]
+	2162574806784 -> 2167519615664
+	2167519615664 [label=AccumulateGrad]
+	2167519612688 -> 2167519612736
+	2167519612688 -> 2167519546976 [dir=none]
+	2167519546976 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519612688 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:       (1280, 1)"]
+	2167519613648 -> 2167519612688
+	2167519611488 -> 2167519611728
+	2167519611488 -> 2167519547616 [dir=none]
+	2167519547616 [label="other
+ (261, 1)" fillcolor=orange]
+	2167519611488 -> 2167519547696 [dir=none]
+	2167519547696 [label="self
+ (261, 256)" fillcolor=orange]
+	2167519611488 [label="MulBackward0
+---------------------
+other: [saved tensor]
+self : [saved tensor]"]
+	2167519615376 -> 2167519611488
+	2167519615376 -> 2167519547776 [dir=none]
+	2167519547776 [label="mat1
+ (261, 1024)" fillcolor=orange]
+	2167519615376 -> 2167519684448 [dir=none]
+	2167519684448 [label="mat2
+ (1024, 256)" fillcolor=orange]
+	2167519615376 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :    (261, 1024)
+mat1_sym_strides:      (1024, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (1024, 256)
+mat2_sym_strides:      (1, 1024)"]
+	2167519615760 -> 2167519615376
+	2162574806304 [label="transformer_encoder.layers.0.moe.experts.4.net.3.bias
+ (256)" fillcolor=lightblue]
+	2162574806304 -> 2167519615760
+	2167519615760 [label=AccumulateGrad]
+	2167519615712 -> 2167519615376
+	2167519615712 -> 2167519684928 [dir=none]
+	2167519684928 [label="result
+ (261, 1024)" fillcolor=orange]
+	2167519615712 [label="ReluBackward0
+----------------------
+result: [saved tensor]"]
+	2167519615424 -> 2167519615712
+	2167519615424 -> 2167519547536 [dir=none]
+	2167519547536 [label="mat1
+ (261, 256)" fillcolor=orange]
+	2167519615424 -> 2167519685168 [dir=none]
+	2167519685168 [label="mat2
+ (256, 1024)" fillcolor=orange]
+	2167519615424 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :     (261, 256)
+mat1_sym_strides:       (256, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (256, 1024)
+mat2_sym_strides:       (1, 256)"]
+	2167519614992 -> 2167519615424
+	2162574815904 [label="transformer_encoder.layers.0.moe.experts.4.net.0.bias
+ (1024)" fillcolor=lightblue]
+	2162574815904 -> 2167519614992
+	2167519614992 [label=AccumulateGrad]
+	2167519615808 -> 2167519615424
+	2167519615808 -> 2167519547456 [dir=none]
+	2167519547456 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519615808 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:     (1280, 256)"]
+	2167440513520 -> 2167519615808
+	2167519615520 -> 2167519615424
+	2167519615520 [label=TBackward0]
+	2167519616048 -> 2167519615520
+	2162574815584 [label="transformer_encoder.layers.0.moe.experts.4.net.0.weight
+ (1024, 256)" fillcolor=lightblue]
+	2162574815584 -> 2167519616048
+	2167519616048 [label=AccumulateGrad]
+	2167519615616 -> 2167519615376
+	2167519615616 [label=TBackward0]
+	2167519616144 -> 2167519615616
+	2162574806144 [label="transformer_encoder.layers.0.moe.experts.4.net.3.weight
+ (256, 1024)" fillcolor=lightblue]
+	2162574806144 -> 2167519616144
+	2167519616144 [label=AccumulateGrad]
+	2167519612304 -> 2167519611488
+	2167519612304 -> 2167519547456 [dir=none]
+	2167519547456 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519612304 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:       (1280, 1)"]
+	2167519613648 -> 2167519612304
+	2167519611968 -> 2167519611296
+	2167519611968 -> 2167519548096 [dir=none]
+	2167519548096 [label="other
+ (42, 1)" fillcolor=orange]
+	2167519611968 -> 2167519548176 [dir=none]
+	2167519548176 [label="self
+ (42, 256)" fillcolor=orange]
+	2167519611968 [label="MulBackward0
+---------------------
+other: [saved tensor]
+self : [saved tensor]"]
+	2167519615856 -> 2167519611968
+	2167519615856 -> 2167519548256 [dir=none]
+	2167519548256 [label="mat1
+ (42, 1024)" fillcolor=orange]
+	2167519615856 -> 2167519686608 [dir=none]
+	2167519686608 [label="mat2
+ (1024, 256)" fillcolor=orange]
+	2167519615856 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :     (42, 1024)
+mat1_sym_strides:      (1024, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (1024, 256)
+mat2_sym_strides:      (1, 1024)"]
+	2167519616240 -> 2167519615856
+	2162574805904 [label="transformer_encoder.layers.0.moe.experts.5.net.3.bias
+ (256)" fillcolor=lightblue]
+	2162574805904 -> 2167519616240
+	2167519616240 [label=AccumulateGrad]
+	2167519615952 -> 2167519615856
+	2167519615952 -> 2167519687088 [dir=none]
+	2167519687088 [label="result
+ (42, 1024)" fillcolor=orange]
+	2167519615952 [label="ReluBackward0
+----------------------
+result: [saved tensor]"]
+	2167519615904 -> 2167519615952
+	2167519615904 -> 2167519548016 [dir=none]
+	2167519548016 [label="mat1
+ (42, 256)" fillcolor=orange]
+	2167519615904 -> 2167519687328 [dir=none]
+	2167519687328 [label="mat2
+ (256, 1024)" fillcolor=orange]
+	2167519615904 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :      (42, 256)
+mat1_sym_strides:       (256, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (256, 1024)
+mat2_sym_strides:       (1, 256)"]
+	2167519616192 -> 2167519615904
+	2162574815664 [label="transformer_encoder.layers.0.moe.experts.5.net.0.bias
+ (1024)" fillcolor=lightblue]
+	2162574815664 -> 2167519616192
+	2167519616192 [label=AccumulateGrad]
+	2167519616288 -> 2167519615904
+	2167519616288 -> 2167519547936 [dir=none]
+	2167519547936 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519616288 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:     (1280, 256)"]
+	2167440513520 -> 2167519616288
+	2167519616000 -> 2167519615904
+	2167519616000 [label=TBackward0]
+	2167519616528 -> 2167519616000
+	2162574815504 [label="transformer_encoder.layers.0.moe.experts.5.net.0.weight
+ (1024, 256)" fillcolor=lightblue]
+	2162574815504 -> 2167519616528
+	2167519616528 [label=AccumulateGrad]
+	2167519616096 -> 2167519615856
+	2167519616096 [label=TBackward0]
+	2167519616624 -> 2167519616096
+	2162574815424 [label="transformer_encoder.layers.0.moe.experts.5.net.3.weight
+ (256, 1024)" fillcolor=lightblue]
+	2162574815424 -> 2167519616624
+	2167519616624 [label=AccumulateGrad]
+	2167519612832 -> 2167519611968
+	2167519612832 -> 2167519547936 [dir=none]
+	2167519547936 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519612832 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:       (1280, 1)"]
+	2167519613648 -> 2167519612832
+	2167519611680 -> 2167519609712
+	2167519611680 -> 2167519548576 [dir=none]
+	2167519548576 [label="other
+ (329, 1)" fillcolor=orange]
+	2167519611680 -> 2167519548656 [dir=none]
+	2167519548656 [label="self
+ (329, 256)" fillcolor=orange]
+	2167519611680 [label="MulBackward0
+---------------------
+other: [saved tensor]
+self : [saved tensor]"]
+	2167519616336 -> 2167519611680
+	2167519616336 -> 2167519548736 [dir=none]
+	2167519548736 [label="mat1
+ (329, 1024)" fillcolor=orange]
+	2167519616336 -> 2167519688768 [dir=none]
+	2167519688768 [label="mat2
+ (1024, 256)" fillcolor=orange]
+	2167519616336 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :    (329, 1024)
+mat1_sym_strides:      (1024, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (1024, 256)
+mat2_sym_strides:      (1, 1024)"]
+	2167519616720 -> 2167519616336
+	2162574815264 [label="transformer_encoder.layers.0.moe.experts.6.net.3.bias
+ (256)" fillcolor=lightblue]
+	2162574815264 -> 2167519616720
+	2167519616720 [label=AccumulateGrad]
+	2167519616672 -> 2167519616336
+	2167519616672 -> 2167519689248 [dir=none]
+	2167519689248 [label="result
+ (329, 1024)" fillcolor=orange]
+	2167519616672 [label="ReluBackward0
+----------------------
+result: [saved tensor]"]
+	2167519616384 -> 2167519616672
+	2167519616384 -> 2167519548496 [dir=none]
+	2167519548496 [label="mat1
+ (329, 256)" fillcolor=orange]
+	2167519616384 -> 2167519689488 [dir=none]
+	2167519689488 [label="mat2
+ (256, 1024)" fillcolor=orange]
+	2167519616384 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :     (329, 256)
+mat1_sym_strides:       (256, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (256, 1024)
+mat2_sym_strides:       (1, 256)"]
+	2167519616480 -> 2167519616384
+	2162574806224 [label="transformer_encoder.layers.0.moe.experts.6.net.0.bias
+ (1024)" fillcolor=lightblue]
+	2162574806224 -> 2167519616480
+	2167519616480 [label=AccumulateGrad]
+	2167519616768 -> 2167519616384
+	2167519616768 -> 2167519548416 [dir=none]
+	2167519548416 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519616768 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:     (1280, 256)"]
+	2167440513520 -> 2167519616768
+	2167519615472 -> 2167519616384
+	2167519615472 [label=TBackward0]
+	2167519617008 -> 2167519615472
+	2162574805984 [label="transformer_encoder.layers.0.moe.experts.6.net.0.weight
+ (1024, 256)" fillcolor=lightblue]
+	2162574805984 -> 2167519617008
+	2167519617008 [label=AccumulateGrad]
+	2167519616576 -> 2167519616336
+	2167519616576 [label=TBackward0]
+	2167519617104 -> 2167519616576
+	2162574815344 [label="transformer_encoder.layers.0.moe.experts.6.net.3.weight
+ (256, 1024)" fillcolor=lightblue]
+	2162574815344 -> 2167519617104
+	2167519617104 [label=AccumulateGrad]
+	2167519612880 -> 2167519611680
+	2167519612880 -> 2167519548416 [dir=none]
+	2167519548416 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519612880 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:       (1280, 1)"]
+	2167519613648 -> 2167519612880
+	2167519611248 -> 2167519609952
+	2167519611248 -> 2167519549216 [dir=none]
+	2167519549216 [label="other
+ (88, 1)" fillcolor=orange]
+	2167519611248 -> 2167519549296 [dir=none]
+	2167519549296 [label="self
+ (88, 256)" fillcolor=orange]
+	2167519611248 [label="MulBackward0
+---------------------
+other: [saved tensor]
+self : [saved tensor]"]
+	2167519616816 -> 2167519611248
+	2167519616816 -> 2167519549376 [dir=none]
+	2167519549376 [label="mat1
+ (88, 1024)" fillcolor=orange]
+	2167519616816 -> 2167519740144 [dir=none]
+	2167519740144 [label="mat2
+ (1024, 256)" fillcolor=orange]
+	2167519616816 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :     (88, 1024)
+mat1_sym_strides:      (1024, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (1024, 256)
+mat2_sym_strides:      (1, 1024)"]
+	2167519617200 -> 2167519616816
+	2162574815184 [label="transformer_encoder.layers.0.moe.experts.7.net.3.bias
+ (256)" fillcolor=lightblue]
+	2162574815184 -> 2167519617200
+	2167519617200 [label=AccumulateGrad]
+	2167519616912 -> 2167519616816
+	2167519616912 -> 2167519740624 [dir=none]
+	2167519740624 [label="result
+ (88, 1024)" fillcolor=orange]
+	2167519616912 [label="ReluBackward0
+----------------------
+result: [saved tensor]"]
+	2167519616864 -> 2167519616912
+	2167519616864 -> 2167519548976 [dir=none]
+	2167519548976 [label="mat1
+ (88, 256)" fillcolor=orange]
+	2167519616864 -> 2167519740864 [dir=none]
+	2167519740864 [label="mat2
+ (256, 1024)" fillcolor=orange]
+	2167519616864 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :      (88, 256)
+mat1_sym_strides:       (256, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (256, 1024)
+mat2_sym_strides:       (1, 256)"]
+	2167519617152 -> 2167519616864
+	2162574806064 [label="transformer_encoder.layers.0.moe.experts.7.net.0.bias
+ (1024)" fillcolor=lightblue]
+	2162574806064 -> 2167519617152
+	2167519617152 [label=AccumulateGrad]
+	2167519617248 -> 2167519616864
+	2167519617248 -> 2167519548896 [dir=none]
+	2167519548896 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519617248 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:     (1280, 256)"]
+	2167440513520 -> 2167519617248
+	2167519616960 -> 2167519616864
+	2167519616960 [label=TBackward0]
+	2167519617488 -> 2167519616960
+	2162574805824 [label="transformer_encoder.layers.0.moe.experts.7.net.0.weight
+ (1024, 256)" fillcolor=lightblue]
+	2162574805824 -> 2167519617488
+	2167519617488 [label=AccumulateGrad]
+	2167519617056 -> 2167519616816
+	2167519617056 [label=TBackward0]
+	2167519617584 -> 2167519617056
+	2162574805744 [label="transformer_encoder.layers.0.moe.experts.7.net.3.weight
+ (256, 1024)" fillcolor=lightblue]
+	2162574805744 -> 2167519617584
+	2167519617584 [label=AccumulateGrad]
+	2167519611440 -> 2167519611248
+	2167519611440 -> 2167519548896 [dir=none]
+	2167519548896 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519611440 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:       (1280, 1)"]
+	2167519613648 -> 2167519611440
+	2167519608944 -> 2167519609040
+	2162574807424 [label="transformer_encoder.layers.0.norm2.weight
+ (256)" fillcolor=lightblue]
+	2162574807424 -> 2167519608944
+	2167519608944 [label=AccumulateGrad]
+	2167519608896 -> 2167519609040
+	2162574817104 [label="transformer_encoder.layers.0.norm2.bias
+ (256)" fillcolor=lightblue]
+	2162574817104 -> 2167519608896
+	2167519608896 [label=AccumulateGrad]
+	2167519609088 -> 2167519475552
+	2167519609088 [label="TransposeBackward0
+------------------
+dim0: 1
+dim1: 0"]
+	2167519609808 -> 2167519609088
+	2167519609808 [label="ViewBackward0
+---------------------------
+self_sym_sizes: (1280, 256)"]
+	2167519617632 -> 2167519609808
+	2167519617632 -> 2167519545136 [dir=none]
+	2167519545136 [label="mat1
+ (1280, 256)" fillcolor=orange]
+	2167519617632 -> 2167519742704 [dir=none]
+	2167519742704 [label="mat2
+ (256, 256)" fillcolor=orange]
+	2167519617632 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :    (1280, 256)
+mat1_sym_strides:       (256, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :     (256, 256)
+mat2_sym_strides:       (1, 256)"]
+	2167519609424 -> 2167519617632
+	2162574805424 [label="transformer_encoder.layers.1.self_attn.out_proj.bias
+ (256)" fillcolor=lightblue]
+	2162574805424 -> 2167519609424
+	2167519609424 [label=AccumulateGrad]
+	2167519610960 -> 2167519617632
+	2167519610960 [label="ViewBackward0
+-------------------------------
+self_sym_sizes: (32, 40, 8, 32)"]
+	2167519617344 -> 2167519610960
+	2167519617344 [label=CloneBackward0]
+	2167519617440 -> 2167519617344
+	2167519617440 [label="PermuteBackward0
+------------------
+dims: (2, 0, 1, 3)"]
+	2167519617296 -> 2167519617440
+	2167519617296 -> 2167519549696 [dir=none]
+	2167519549696 [label="key
+ (40, 8, 32, 32)" fillcolor=orange]
+	2167519617296 -> 2167519743584 [dir=none]
+	2167519743584 [label="log_sumexp
+ (40, 8, 32)" fillcolor=orange]
+	2167519617296 -> 2167519743744 [dir=none]
+	2167519743744 [label="output
+ (40, 8, 32, 32)" fillcolor=orange]
+	2167519617296 -> 2167519743824 [dir=none]
+	2167519743824 [label="philox_offset
+ ()" fillcolor=orange]
+	2167519617296 -> 2167519743024 [dir=none]
+	2167519743024 [label="philox_seed
+ ()" fillcolor=orange]
+	2167519617296 -> 2167519549536 [dir=none]
+	2167519549536 [label="query
+ (40, 8, 32, 32)" fillcolor=orange]
+	2167519617296 -> 2167519549616 [dir=none]
+	2167519549616 [label="value
+ (40, 8, 32, 32)" fillcolor=orange]
+	2167519617296 [label="ScaledDotProductEfficientAttentionBackward0
+-------------------------------------------
+attn_bias    :           None
+dropout_p    :            0.0
+is_causal    :          False
+key          : [saved tensor]
+log_sumexp   : [saved tensor]
+output       : [saved tensor]
+philox_offset: [saved tensor]
+philox_seed  : [saved tensor]
+query        : [saved tensor]
+scale        :           None
+value        : [saved tensor]"]
+	2167519617920 -> 2167519617296
+	2167519617920 [label="ViewBackward0
+-----------------------------
+self_sym_sizes: (320, 32, 32)"]
+	2167519618160 -> 2167519617920
+	2167519618160 [label="TransposeBackward0
+------------------
+dim0: 0
+dim1: 1"]
+	2167519618112 -> 2167519618160
+	2167519618112 [label="ViewBackward0
+-----------------------------
+self_sym_sizes: (32, 40, 256)"]
+	2167519617968 -> 2167519618112
+	2167519617968 [label="SelectBackward0
+--------------------------------
+dim           :                0
+index         :                0
+self_sym_sizes: (3, 32, 40, 256)"]
+	2167519618352 -> 2167519617968
+	2167519618352 [label=CloneBackward0]
+	2167519618592 -> 2167519618352
+	2167519618592 [label="SqueezeBackward1
+-----------------------------------
+dim           :          4294967294
+self_sym_sizes: (3, 32, 40, 1, 256)"]
+	2167519618016 -> 2167519618592
+	2167519618016 [label="TransposeBackward0
+------------------
+dim0:          0
+dim1: 4294967294"]
+	2167519618736 -> 2167519618016
+	2167519618736 [label="UnsqueezeBackward0
+------------------
+dim: 0"]
+	2167519618880 -> 2167519618736
+	2167519618880 [label="ViewBackward0
+-----------------------------
+self_sym_sizes: (32, 40, 768)"]
+	2167519619024 -> 2167519618880
+	2167519619024 [label="AddBackward0
+------------
+alpha: 1"]
+	2167519618976 -> 2167519619024
+	2167519618976 [label="UnsafeViewBackward0
+---------------------------
+self_sym_sizes: (1280, 768)"]
+	2167519619216 -> 2167519618976
+	2167519619216 -> 2167519745024 [dir=none]
+	2167519745024 [label="mat2
+ (256, 768)" fillcolor=orange]
+	2167519619216 -> 2167519745184 [dir=none]
+	2167519745184 [label="self
+ (1280, 256)" fillcolor=orange]
+	2167519619216 [label="MmBackward0
+--------------------------------
+mat2            : [saved tensor]
+mat2_sym_sizes  :     (256, 768)
+mat2_sym_strides:       (1, 256)
+self            : [saved tensor]
+self_sym_sizes  :    (1280, 256)
+self_sym_strides:       (256, 1)"]
+	2167519619600 -> 2167519619216
+	2167519619600 [label="UnsafeViewBackward0
+-----------------------------
+self_sym_sizes: (32, 40, 256)"]
+	2167519619744 -> 2167519619600
+	2167519619744 [label=CloneBackward0]
+	2167519619696 -> 2167519619744
+	2167519619696 [label="TransposeBackward0
+------------------
+dim0: 1
+dim1: 0"]
+	2167519609040 -> 2167519619696
+	2167519619456 -> 2167519619216
+	2167519619456 [label=TBackward0]
+	2167519619840 -> 2167519619456
+	2162574816704 [label="transformer_encoder.layers.1.self_attn.in_proj_weight
+ (768, 256)" fillcolor=lightblue]
+	2162574816704 -> 2167519619840
+	2167519619840 [label=AccumulateGrad]
+	2167519619120 -> 2167519619024
+	2162574807504 [label="transformer_encoder.layers.1.self_attn.in_proj_bias
+ (768)" fillcolor=lightblue]
+	2162574807504 -> 2167519619120
+	2167519619120 [label=AccumulateGrad]
+	2167519617824 -> 2167519617296
+	2167519617824 [label="ViewBackward0
+-----------------------------
+self_sym_sizes: (320, 32, 32)"]
+	2167519618400 -> 2167519617824
+	2167519618400 [label="TransposeBackward0
+------------------
+dim0: 0
+dim1: 1"]
+	2167519617872 -> 2167519618400
+	2167519617872 [label="ViewBackward0
+-----------------------------
+self_sym_sizes: (32, 40, 256)"]
+	2167519619072 -> 2167519617872
+	2167519619072 [label="SelectBackward0
+--------------------------------
+dim           :                0
+index         :                1
+self_sym_sizes: (3, 32, 40, 256)"]
+	2167519618352 -> 2167519619072
+	2167519617680 -> 2167519617296
+	2167519617680 [label="ViewBackward0
+-----------------------------
+self_sym_sizes: (320, 32, 32)"]
+	2167519619312 -> 2167519617680
+	2167519619312 [label="TransposeBackward0
+------------------
+dim0: 0
+dim1: 1"]
+	2167519618928 -> 2167519619312
+	2167519618928 [label="ViewBackward0
+-----------------------------
+self_sym_sizes: (32, 40, 256)"]
+	2167519619360 -> 2167519618928
+	2167519619360 [label="SelectBackward0
+--------------------------------
+dim           :                0
+index         :                2
+self_sym_sizes: (3, 32, 40, 256)"]
+	2167519618352 -> 2167519619360
+	2167519609472 -> 2167519617632
+	2167519609472 [label=TBackward0]
+	2167519617728 -> 2167519609472
+	2162574815104 [label="transformer_encoder.layers.1.self_attn.out_proj.weight
+ (256, 256)" fillcolor=lightblue]
+	2162574815104 -> 2167519617728
+	2167519617728 [label=AccumulateGrad]
+	2167519477424 -> 2167519477520
+	2162574816384 [label="transformer_encoder.layers.1.norm1.weight
+ (256)" fillcolor=lightblue]
+	2162574816384 -> 2167519477424
+	2167519477424 [label=AccumulateGrad]
+	2167519477712 -> 2167519477520
+	2162574816224 [label="transformer_encoder.layers.1.norm1.bias
+ (256)" fillcolor=lightblue]
+	2162574816224 -> 2167519477712
+	2167519477712 [label=AccumulateGrad]
+	2167519477568 -> 2167519477136
+	2167519477568 [label="ViewBackward0
+---------------------------
+self_sym_sizes: (1280, 256)"]
+	2167519477472 -> 2167519477568
+	2167519477472 -> 2167519553856 [dir=none]
+	2167519553856 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519477472 [label="IndexPutBackward0
+---------------------------
+accumulate:           False
+indices   : [saved tensors]"]
+	2167519609136 -> 2167519477472
+	2167519609136 -> 2167519553376 [dir=none]
+	2167519553376 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519609136 [label="IndexPutBackward0
+---------------------------
+accumulate:           False
+indices   : [saved tensors]"]
+	2167519617536 -> 2167519609136
+	2167519617536 -> 2167519552896 [dir=none]
+	2167519552896 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519617536 [label="IndexPutBackward0
+---------------------------
+accumulate:           False
+indices   : [saved tensors]"]
+	2167519618304 -> 2167519617536
+	2167519618304 -> 2167519552416 [dir=none]
+	2167519552416 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519618304 [label="IndexPutBackward0
+---------------------------
+accumulate:           False
+indices   : [saved tensors]"]
+	2167519619264 -> 2167519618304
+	2167519619264 -> 2167519551936 [dir=none]
+	2167519551936 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519619264 [label="IndexPutBackward0
+---------------------------
+accumulate:           False
+indices   : [saved tensors]"]
+	2167519620080 -> 2167519619264
+	2167519620080 -> 2167519551456 [dir=none]
+	2167519551456 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519620080 [label="IndexPutBackward0
+---------------------------
+accumulate:           False
+indices   : [saved tensors]"]
+	2167519618208 -> 2167519620080
+	2167519618208 -> 2167519550976 [dir=none]
+	2167519550976 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519618208 [label="IndexPutBackward0
+---------------------------
+accumulate:           False
+indices   : [saved tensors]"]
+	2167519619984 -> 2167519618208
+	2167519619984 -> 2167519550496 [dir=none]
+	2167519550496 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519619984 [label="IndexPutBackward0
+---------------------------
+accumulate:           False
+indices   : [saved tensors]"]
+	2167519620224 -> 2167519619984
+	2167519620224 -> 2167519550656 [dir=none]
+	2167519550656 [label="other
+ (196, 1)" fillcolor=orange]
+	2167519620224 -> 2167519550736 [dir=none]
+	2167519550736 [label="self
+ (196, 256)" fillcolor=orange]
+	2167519620224 [label="MulBackward0
+---------------------
+other: [saved tensor]
+self : [saved tensor]"]
+	2167519620464 -> 2167519620224
+	2167519620464 -> 2167519550816 [dir=none]
+	2167519550816 [label="mat1
+ (196, 1024)" fillcolor=orange]
+	2167519620464 -> 2167519748864 [dir=none]
+	2167519748864 [label="mat2
+ (1024, 256)" fillcolor=orange]
+	2167519620464 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :    (196, 1024)
+mat1_sym_strides:      (1024, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (1024, 256)
+mat2_sym_strides:      (1, 1024)"]
+	2167519620656 -> 2167519620464
+	2162574805024 [label="transformer_encoder.layers.1.moe.experts.0.net.3.bias
+ (256)" fillcolor=lightblue]
+	2162574805024 -> 2167519620656
+	2167519620656 [label=AccumulateGrad]
+	2167519620368 -> 2167519620464
+	2167519620368 -> 2167519749424 [dir=none]
+	2167519749424 [label="result
+ (196, 1024)" fillcolor=orange]
+	2167519620368 [label="ReluBackward0
+----------------------
+result: [saved tensor]"]
+	2167519620704 -> 2167519620368
+	2167519620704 -> 2167519550576 [dir=none]
+	2167519550576 [label="mat1
+ (196, 256)" fillcolor=orange]
+	2167519620704 -> 2167519749664 [dir=none]
+	2167519749664 [label="mat2
+ (256, 1024)" fillcolor=orange]
+	2167519620704 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :     (196, 256)
+mat1_sym_strides:       (256, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (256, 1024)
+mat2_sym_strides:       (1, 256)"]
+	2167519620608 -> 2167519620704
+	2162574804944 [label="transformer_encoder.layers.1.moe.experts.0.net.0.bias
+ (1024)" fillcolor=lightblue]
+	2162574804944 -> 2167519620608
+	2167519620608 [label=AccumulateGrad]
+	2167519620800 -> 2167519620704
+	2167519620800 -> 2167519550496 [dir=none]
+	2167519550496 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519620800 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:     (1280, 256)"]
+	2167519621088 -> 2167519620800
+	2167519621088 [label="ViewBackward0
+-----------------------------
+self_sym_sizes: (40, 32, 256)"]
+	2167519477520 -> 2167519621088
+	2167519620752 -> 2167519620704
+	2167519620752 [label=TBackward0]
+	2167519620512 -> 2167519620752
+	2162574814784 [label="transformer_encoder.layers.1.moe.experts.0.net.0.weight
+ (1024, 256)" fillcolor=lightblue]
+	2162574814784 -> 2167519620512
+	2167519620512 [label=AccumulateGrad]
+	2167519620560 -> 2167519620464
+	2167519620560 [label=TBackward0]
+	2167519621232 -> 2167519620560
+	2162574805104 [label="transformer_encoder.layers.1.moe.experts.0.net.3.weight
+ (256, 1024)" fillcolor=lightblue]
+	2162574805104 -> 2167519621232
+	2167519621232 [label=AccumulateGrad]
+	2167519620416 -> 2167519620224
+	2167519620416 -> 2167519550496 [dir=none]
+	2167519550496 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519620416 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:       (1280, 1)"]
+	2167519620848 -> 2167519620416
+	2167519620848 -> 2167519751104 [dir=none]
+	2167519751104 [label="result
+ (1280, 1)" fillcolor=orange]
+	2167519620848 [label="SoftmaxBackward0
+----------------------
+dim   :     4294967295
+result: [saved tensor]"]
+	2167519621040 -> 2167519620848
+	2167519621040 -> 2167519550256 [dir=none]
+	2167519550256 [label="indices
+ (1280, 1)" fillcolor=orange]
+	2167519621040 [label="TopkBackward0
+------------------------------
+dim           :     4294967295
+indices       : [saved tensor]
+self_sym_sizes:      (1280, 8)"]
+	2167519620896 -> 2167519621040
+	2167519620896 -> 2167519550016 [dir=none]
+	2167519550016 [label="mat1
+ (1280, 256)" fillcolor=orange]
+	2167519620896 -> 2167519751344 [dir=none]
+	2167519751344 [label="mat2
+ (256, 8)" fillcolor=orange]
+	2167519620896 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :    (1280, 256)
+mat1_sym_strides:       (256, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :       (256, 8)
+mat2_sym_strides:       (1, 256)"]
+	2167519621328 -> 2167519620896
+	2162574805664 [label="transformer_encoder.layers.1.moe.gate.bias
+ (8)" fillcolor=lightblue]
+	2162574805664 -> 2167519621328
+	2167519621328 [label=AccumulateGrad]
+	2167519621088 -> 2167519620896
+	2167519621376 -> 2167519620896
+	2167519621376 [label=TBackward0]
+	2167519621616 -> 2167519621376
+	2162574816304 [label="transformer_encoder.layers.1.moe.gate.weight
+ (8, 256)" fillcolor=lightblue]
+	2162574816304 -> 2167519621616
+	2167519621616 [label=AccumulateGrad]
+	2167519619936 -> 2167519618208
+	2167519619936 -> 2167519551136 [dir=none]
+	2167519551136 [label="other
+ (77, 1)" fillcolor=orange]
+	2167519619936 -> 2167519551216 [dir=none]
+	2167519551216 [label="self
+ (77, 256)" fillcolor=orange]
+	2167519619936 [label="MulBackward0
+---------------------
+other: [saved tensor]
+self : [saved tensor]"]
+	2167519621184 -> 2167519619936
+	2167519621184 -> 2167519551296 [dir=none]
+	2167519551296 [label="mat1
+ (77, 1024)" fillcolor=orange]
+	2167519621184 -> 2167519752144 [dir=none]
+	2167519752144 [label="mat2
+ (1024, 256)" fillcolor=orange]
+	2167519621184 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :     (77, 1024)
+mat1_sym_strides:      (1024, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (1024, 256)
+mat2_sym_strides:      (1, 1024)"]
+	2167519621472 -> 2167519621184
+	2162574804864 [label="transformer_encoder.layers.1.moe.experts.1.net.3.bias
+ (256)" fillcolor=lightblue]
+	2162574804864 -> 2167519621472
+	2167519621472 [label=AccumulateGrad]
+	2167519621280 -> 2167519621184
+	2167519621280 -> 2167519752704 [dir=none]
+	2167519752704 [label="result
+ (77, 1024)" fillcolor=orange]
+	2167519621280 [label="ReluBackward0
+----------------------
+result: [saved tensor]"]
+	2167519621568 -> 2167519621280
+	2167519621568 -> 2167519551056 [dir=none]
+	2167519551056 [label="mat1
+ (77, 256)" fillcolor=orange]
+	2167519621568 -> 2167519752944 [dir=none]
+	2167519752944 [label="mat2
+ (256, 1024)" fillcolor=orange]
+	2167519621568 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :      (77, 256)
+mat1_sym_strides:       (256, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (256, 1024)
+mat2_sym_strides:       (1, 256)"]
+	2167519621136 -> 2167519621568
+	2162574814864 [label="transformer_encoder.layers.1.moe.experts.1.net.0.bias
+ (1024)" fillcolor=lightblue]
+	2162574814864 -> 2167519621136
+	2167519621136 [label=AccumulateGrad]
+	2167519620992 -> 2167519621568
+	2167519620992 -> 2167519550976 [dir=none]
+	2167519550976 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519620992 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:     (1280, 256)"]
+	2167519621088 -> 2167519620992
+	2167519621520 -> 2167519621568
+	2167519621520 [label=TBackward0]
+	2167519621856 -> 2167519621520
+	2162574814624 [label="transformer_encoder.layers.1.moe.experts.1.net.0.weight
+ (1024, 256)" fillcolor=lightblue]
+	2162574814624 -> 2167519621856
+	2167519621856 [label=AccumulateGrad]
+	2167519620944 -> 2167519621184
+	2167519620944 [label=TBackward0]
+	2167519621952 -> 2167519620944
+	2162574804704 [label="transformer_encoder.layers.1.moe.experts.1.net.3.weight
+ (256, 1024)" fillcolor=lightblue]
+	2162574804704 -> 2167519621952
+	2167519621952 [label=AccumulateGrad]
+	2167519620272 -> 2167519619936
+	2167519620272 -> 2167519550976 [dir=none]
+	2167519550976 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519620272 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:       (1280, 1)"]
+	2167519620848 -> 2167519620272
+	2167519620128 -> 2167519620080
+	2167519620128 -> 2167519551616 [dir=none]
+	2167519551616 [label="other
+ (63, 1)" fillcolor=orange]
+	2167519620128 -> 2167519551696 [dir=none]
+	2167519551696 [label="self
+ (63, 256)" fillcolor=orange]
+	2167519620128 [label="MulBackward0
+---------------------
+other: [saved tensor]
+self : [saved tensor]"]
+	2167519621664 -> 2167519620128
+	2167519621664 -> 2167519551776 [dir=none]
+	2167519551776 [label="mat1
+ (63, 1024)" fillcolor=orange]
+	2167519621664 -> 2167519754384 [dir=none]
+	2167519754384 [label="mat2
+ (1024, 256)" fillcolor=orange]
+	2167519621664 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :     (63, 1024)
+mat1_sym_strides:      (1024, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (1024, 256)
+mat2_sym_strides:      (1, 1024)"]
+	2167519622048 -> 2167519621664
+	2162574804464 [label="transformer_encoder.layers.1.moe.experts.2.net.3.bias
+ (256)" fillcolor=lightblue]
+	2162574804464 -> 2167519622048
+	2167519622048 [label=AccumulateGrad]
+	2167519621760 -> 2167519621664
+	2167519621760 -> 2167519754864 [dir=none]
+	2167519754864 [label="result
+ (63, 1024)" fillcolor=orange]
+	2167519621760 [label="ReluBackward0
+----------------------
+result: [saved tensor]"]
+	2167519621424 -> 2167519621760
+	2167519621424 -> 2167519551536 [dir=none]
+	2167519551536 [label="mat1
+ (63, 256)" fillcolor=orange]
+	2167519621424 -> 2167519755104 [dir=none]
+	2167519755104 [label="mat2
+ (256, 1024)" fillcolor=orange]
+	2167519621424 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :      (63, 256)
+mat1_sym_strides:       (256, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (256, 1024)
+mat2_sym_strides:       (1, 256)"]
+	2167519622000 -> 2167519621424
+	2162574814704 [label="transformer_encoder.layers.1.moe.experts.2.net.0.bias
+ (1024)" fillcolor=lightblue]
+	2162574814704 -> 2167519622000
+	2167519622000 [label=AccumulateGrad]
+	2167519622096 -> 2167519621424
+	2167519622096 -> 2167519551456 [dir=none]
+	2167519551456 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519622096 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:     (1280, 256)"]
+	2167519621088 -> 2167519622096
+	2167519621712 -> 2167519621424
+	2167519621712 [label=TBackward0]
+	2167519622336 -> 2167519621712
+	2162574814544 [label="transformer_encoder.layers.1.moe.experts.2.net.0.weight
+ (1024, 256)" fillcolor=lightblue]
+	2162574814544 -> 2167519622336
+	2167519622336 [label=AccumulateGrad]
+	2167519621904 -> 2167519621664
+	2167519621904 [label=TBackward0]
+	2167519622432 -> 2167519621904
+	2162574814464 [label="transformer_encoder.layers.1.moe.experts.2.net.3.weight
+ (256, 1024)" fillcolor=lightblue]
+	2162574814464 -> 2167519622432
+	2167519622432 [label=AccumulateGrad]
+	2167519620320 -> 2167519620128
+	2167519620320 -> 2167519551456 [dir=none]
+	2167519551456 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519620320 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:       (1280, 1)"]
+	2167519620848 -> 2167519620320
+	2167519619648 -> 2167519619264
+	2167519619648 -> 2167519552096 [dir=none]
+	2167519552096 [label="other
+ (242, 1)" fillcolor=orange]
+	2167519619648 -> 2167519552176 [dir=none]
+	2167519552176 [label="self
+ (242, 256)" fillcolor=orange]
+	2167519619648 [label="MulBackward0
+---------------------
+other: [saved tensor]
+self : [saved tensor]"]
+	2167519622144 -> 2167519619648
+	2167519622144 -> 2167519552256 [dir=none]
+	2167519552256 [label="mat1
+ (242, 1024)" fillcolor=orange]
+	2167519622144 -> 2167519772992 [dir=none]
+	2167519772992 [label="mat2
+ (1024, 256)" fillcolor=orange]
+	2167519622144 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :    (242, 1024)
+mat1_sym_strides:      (1024, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (1024, 256)
+mat2_sym_strides:      (1, 1024)"]
+	2167519622528 -> 2167519622144
+	2162574814304 [label="transformer_encoder.layers.1.moe.experts.3.net.3.bias
+ (256)" fillcolor=lightblue]
+	2162574814304 -> 2167519622528
+	2167519622528 [label=AccumulateGrad]
+	2167519622480 -> 2167519622144
+	2167519622480 -> 2167519773472 [dir=none]
+	2167519773472 [label="result
+ (242, 1024)" fillcolor=orange]
+	2167519622480 [label="ReluBackward0
+----------------------
+result: [saved tensor]"]
+	2167519622192 -> 2167519622480
+	2167519622192 -> 2167519552016 [dir=none]
+	2167519552016 [label="mat1
+ (242, 256)" fillcolor=orange]
+	2167519622192 -> 2167519773712 [dir=none]
+	2167519773712 [label="mat2
+ (256, 1024)" fillcolor=orange]
+	2167519622192 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :     (242, 256)
+mat1_sym_strides:       (256, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (256, 1024)
+mat2_sym_strides:       (1, 256)"]
+	2167519622288 -> 2167519622192
+	2162574804784 [label="transformer_encoder.layers.1.moe.experts.3.net.0.bias
+ (1024)" fillcolor=lightblue]
+	2162574804784 -> 2167519622288
+	2167519622288 [label=AccumulateGrad]
+	2167519622576 -> 2167519622192
+	2167519622576 -> 2167519551936 [dir=none]
+	2167519551936 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519622576 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:     (1280, 256)"]
+	2167519621088 -> 2167519622576
+	2167519621808 -> 2167519622192
+	2167519621808 [label=TBackward0]
+	2167519622816 -> 2167519621808
+	2162574804544 [label="transformer_encoder.layers.1.moe.experts.3.net.0.weight
+ (1024, 256)" fillcolor=lightblue]
+	2162574804544 -> 2167519622816
+	2167519622816 [label=AccumulateGrad]
+	2167519622384 -> 2167519622144
+	2167519622384 [label=TBackward0]
+	2167519622912 -> 2167519622384
+	2162574814384 [label="transformer_encoder.layers.1.moe.experts.3.net.3.weight
+ (256, 1024)" fillcolor=lightblue]
+	2162574814384 -> 2167519622912
+	2167519622912 [label=AccumulateGrad]
+	2167519620176 -> 2167519619648
+	2167519620176 -> 2167519551936 [dir=none]
+	2167519551936 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519620176 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:       (1280, 1)"]
+	2167519620848 -> 2167519620176
+	2167519618064 -> 2167519618304
+	2167519618064 -> 2167519552576 [dir=none]
+	2167519552576 [label="other
+ (190, 1)" fillcolor=orange]
+	2167519618064 -> 2167519552656 [dir=none]
+	2167519552656 [label="self
+ (190, 256)" fillcolor=orange]
+	2167519618064 [label="MulBackward0
+---------------------
+other: [saved tensor]
+self : [saved tensor]"]
+	2167519622624 -> 2167519618064
+	2167519622624 -> 2167519552736 [dir=none]
+	2167519552736 [label="mat1
+ (190, 1024)" fillcolor=orange]
+	2167519622624 -> 2167519775152 [dir=none]
+	2167519775152 [label="mat2
+ (1024, 256)" fillcolor=orange]
+	2167519622624 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :    (190, 1024)
+mat1_sym_strides:      (1024, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (1024, 256)
+mat2_sym_strides:      (1, 1024)"]
+	2167519623008 -> 2167519622624
+	2162574814224 [label="transformer_encoder.layers.1.moe.experts.4.net.3.bias
+ (256)" fillcolor=lightblue]
+	2162574814224 -> 2167519623008
+	2167519623008 [label=AccumulateGrad]
+	2167519622960 -> 2167519622624
+	2167519622960 -> 2167519775632 [dir=none]
+	2167519775632 [label="result
+ (190, 1024)" fillcolor=orange]
+	2167519622960 [label="ReluBackward0
+----------------------
+result: [saved tensor]"]
+	2167519622672 -> 2167519622960
+	2167519622672 -> 2167519552496 [dir=none]
+	2167519552496 [label="mat1
+ (190, 256)" fillcolor=orange]
+	2167519622672 -> 2167519775872 [dir=none]
+	2167519775872 [label="mat2
+ (256, 1024)" fillcolor=orange]
+	2167519622672 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :     (190, 256)
+mat1_sym_strides:       (256, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (256, 1024)
+mat2_sym_strides:       (1, 256)"]
+	2167519622240 -> 2167519622672
+	2162574804624 [label="transformer_encoder.layers.1.moe.experts.4.net.0.bias
+ (1024)" fillcolor=lightblue]
+	2162574804624 -> 2167519622240
+	2167519622240 [label=AccumulateGrad]
+	2167519623056 -> 2167519622672
+	2167519623056 -> 2167519552416 [dir=none]
+	2167519552416 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519623056 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:     (1280, 256)"]
+	2167519621088 -> 2167519623056
+	2167519622768 -> 2167519622672
+	2167519622768 [label=TBackward0]
+	2167519623296 -> 2167519622768
+	2162574804384 [label="transformer_encoder.layers.1.moe.experts.4.net.0.weight
+ (1024, 256)" fillcolor=lightblue]
+	2162574804384 -> 2167519623296
+	2167519623296 [label=AccumulateGrad]
+	2167519622864 -> 2167519622624
+	2167519622864 [label=TBackward0]
+	2167519623392 -> 2167519622864
+	2162574804304 [label="transformer_encoder.layers.1.moe.experts.4.net.3.weight
+ (256, 1024)" fillcolor=lightblue]
+	2162574804304 -> 2167519623392
+	2167519623392 [label=AccumulateGrad]
+	2167519620032 -> 2167519618064
+	2167519620032 -> 2167519552416 [dir=none]
+	2167519552416 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519620032 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:       (1280, 1)"]
+	2167519620848 -> 2167519620032
+	2167519618496 -> 2167519617536
+	2167519618496 -> 2167519553056 [dir=none]
+	2167519553056 [label="other
+ (157, 1)" fillcolor=orange]
+	2167519618496 -> 2167519553136 [dir=none]
+	2167519553136 [label="self
+ (157, 256)" fillcolor=orange]
+	2167519618496 [label="MulBackward0
+---------------------
+other: [saved tensor]
+self : [saved tensor]"]
+	2167519623104 -> 2167519618496
+	2167519623104 -> 2167519553216 [dir=none]
+	2167519553216 [label="mat1
+ (157, 1024)" fillcolor=orange]
+	2167519623104 -> 2167519777312 [dir=none]
+	2167519777312 [label="mat2
+ (1024, 256)" fillcolor=orange]
+	2167519623104 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :    (157, 1024)
+mat1_sym_strides:      (1024, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (1024, 256)
+mat2_sym_strides:      (1, 1024)"]
+	2167519623488 -> 2167519623104
+	2162574804064 [label="transformer_encoder.layers.1.moe.experts.5.net.3.bias
+ (256)" fillcolor=lightblue]
+	2162574804064 -> 2167519623488
+	2167519623488 [label=AccumulateGrad]
+	2167519623440 -> 2167519623104
+	2167519623440 -> 2167519777792 [dir=none]
+	2167519777792 [label="result
+ (157, 1024)" fillcolor=orange]
+	2167519623440 [label="ReluBackward0
+----------------------
+result: [saved tensor]"]
+	2167519623152 -> 2167519623440
+	2167519623152 -> 2167519552976 [dir=none]
+	2167519552976 [label="mat1
+ (157, 256)" fillcolor=orange]
+	2167519623152 -> 2167519778032 [dir=none]
+	2167519778032 [label="mat2
+ (256, 1024)" fillcolor=orange]
+	2167519623152 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :     (157, 256)
+mat1_sym_strides:       (256, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (256, 1024)
+mat2_sym_strides:       (1, 256)"]
+	2167519622720 -> 2167519623152
+	2162574804224 [label="transformer_encoder.layers.1.moe.experts.5.net.0.bias
+ (1024)" fillcolor=lightblue]
+	2162574804224 -> 2167519622720
+	2167519622720 [label=AccumulateGrad]
+	2167519623536 -> 2167519623152
+	2167519623536 -> 2167519552896 [dir=none]
+	2167519552896 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519623536 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:     (1280, 256)"]
+	2167519621088 -> 2167519623536
+	2167519623248 -> 2167519623152
+	2167519623248 [label=TBackward0]
+	2167519623776 -> 2167519623248
+	2162574803984 [label="transformer_encoder.layers.1.moe.experts.5.net.0.weight
+ (1024, 256)" fillcolor=lightblue]
+	2162574803984 -> 2167519623776
+	2167519623776 [label=AccumulateGrad]
+	2167519623344 -> 2167519623104
+	2167519623344 [label=TBackward0]
+	2167519623872 -> 2167519623344
+	2162574804144 [label="transformer_encoder.layers.1.moe.experts.5.net.3.weight
+ (256, 1024)" fillcolor=lightblue]
+	2162574804144 -> 2167519623872
+	2167519623872 [label=AccumulateGrad]
+	2167519619792 -> 2167519618496
+	2167519619792 -> 2167519552896 [dir=none]
+	2167519552896 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519619792 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:       (1280, 1)"]
+	2167519620848 -> 2167519619792
+	2167519618256 -> 2167519609136
+	2167519618256 -> 2167519553536 [dir=none]
+	2167519553536 [label="other
+ (260, 1)" fillcolor=orange]
+	2167519618256 -> 2167519553616 [dir=none]
+	2167519553616 [label="self
+ (260, 256)" fillcolor=orange]
+	2167519618256 [label="MulBackward0
+---------------------
+other: [saved tensor]
+self : [saved tensor]"]
+	2167519623584 -> 2167519618256
+	2167519623584 -> 2167519553696 [dir=none]
+	2167519553696 [label="mat1
+ (260, 1024)" fillcolor=orange]
+	2167519623584 -> 2167519779472 [dir=none]
+	2167519779472 [label="mat2
+ (1024, 256)" fillcolor=orange]
+	2167519623584 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :    (260, 1024)
+mat1_sym_strides:      (1024, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (1024, 256)
+mat2_sym_strides:      (1, 1024)"]
+	2167519623968 -> 2167519623584
+	2162574803904 [label="transformer_encoder.layers.1.moe.experts.6.net.3.bias
+ (256)" fillcolor=lightblue]
+	2162574803904 -> 2167519623968
+	2167519623968 [label=AccumulateGrad]
+	2167519623920 -> 2167519623584
+	2167519623920 -> 2167519779952 [dir=none]
+	2167519779952 [label="result
+ (260, 1024)" fillcolor=orange]
+	2167519623920 [label="ReluBackward0
+----------------------
+result: [saved tensor]"]
+	2167519623632 -> 2167519623920
+	2167519623632 -> 2167519553456 [dir=none]
+	2167519553456 [label="mat1
+ (260, 256)" fillcolor=orange]
+	2167519623632 -> 2167519780192 [dir=none]
+	2167519780192 [label="mat2
+ (256, 1024)" fillcolor=orange]
+	2167519623632 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :     (260, 256)
+mat1_sym_strides:       (256, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (256, 1024)
+mat2_sym_strides:       (1, 256)"]
+	2167519623200 -> 2167519623632
+	2162574814144 [label="transformer_encoder.layers.1.moe.experts.6.net.0.bias
+ (1024)" fillcolor=lightblue]
+	2162574814144 -> 2167519623200
+	2167519623200 [label=AccumulateGrad]
+	2167519624016 -> 2167519623632
+	2167519624016 -> 2167519553376 [dir=none]
+	2167519553376 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519624016 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:     (1280, 256)"]
+	2167519621088 -> 2167519624016
+	2167519623728 -> 2167519623632
+	2167519623728 [label=TBackward0]
+	2167519624256 -> 2167519623728
+	2162574813984 [label="transformer_encoder.layers.1.moe.experts.6.net.0.weight
+ (1024, 256)" fillcolor=lightblue]
+	2162574813984 -> 2167519624256
+	2167519624256 [label=AccumulateGrad]
+	2167519623824 -> 2167519623584
+	2167519623824 [label=TBackward0]
+	2167519624352 -> 2167519623824
+	2162574803744 [label="transformer_encoder.layers.1.moe.experts.6.net.3.weight
+ (256, 1024)" fillcolor=lightblue]
+	2162574803744 -> 2167519624352
+	2167519624352 [label=AccumulateGrad]
+	2167519619552 -> 2167519618256
+	2167519619552 -> 2167519553376 [dir=none]
+	2167519553376 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519619552 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:       (1280, 1)"]
+	2167519620848 -> 2167519619552
+	2167519617776 -> 2167519477472
+	2167519617776 -> 2167519554016 [dir=none]
+	2167519554016 [label="other
+ (95, 1)" fillcolor=orange]
+	2167519617776 -> 2167519554096 [dir=none]
+	2167519554096 [label="self
+ (95, 256)" fillcolor=orange]
+	2167519617776 [label="MulBackward0
+---------------------
+other: [saved tensor]
+self : [saved tensor]"]
+	2167519624064 -> 2167519617776
+	2167519624064 -> 2167519554176 [dir=none]
+	2167519554176 [label="mat1
+ (95, 1024)" fillcolor=orange]
+	2167519624064 -> 2167519781632 [dir=none]
+	2167519781632 [label="mat2
+ (1024, 256)" fillcolor=orange]
+	2167519624064 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :     (95, 1024)
+mat1_sym_strides:      (1024, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (1024, 256)
+mat2_sym_strides:      (1, 1024)"]
+	2167519624448 -> 2167519624064
+	2162574803504 [label="transformer_encoder.layers.1.moe.experts.7.net.3.bias
+ (256)" fillcolor=lightblue]
+	2162574803504 -> 2167519624448
+	2167519624448 [label=AccumulateGrad]
+	2167519624160 -> 2167519624064
+	2167519624160 -> 2167519782112 [dir=none]
+	2167519782112 [label="result
+ (95, 1024)" fillcolor=orange]
+	2167519624160 [label="ReluBackward0
+----------------------
+result: [saved tensor]"]
+	2167519624112 -> 2167519624160
+	2167519624112 -> 2167519553936 [dir=none]
+	2167519553936 [label="mat1
+ (95, 256)" fillcolor=orange]
+	2167519624112 -> 2167519782352 [dir=none]
+	2167519782352 [label="mat2
+ (256, 1024)" fillcolor=orange]
+	2167519624112 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :      (95, 256)
+mat1_sym_strides:       (256, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (256, 1024)
+mat2_sym_strides:       (1, 256)"]
+	2167519624400 -> 2167519624112
+	2162574814064 [label="transformer_encoder.layers.1.moe.experts.7.net.0.bias
+ (1024)" fillcolor=lightblue]
+	2162574814064 -> 2167519624400
+	2167519624400 [label=AccumulateGrad]
+	2167519624496 -> 2167519624112
+	2167519624496 -> 2167519553856 [dir=none]
+	2167519553856 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519624496 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:     (1280, 256)"]
+	2167519621088 -> 2167519624496
+	2167519624208 -> 2167519624112
+	2167519624208 [label=TBackward0]
+	2167519624736 -> 2167519624208
+	2162574813904 [label="transformer_encoder.layers.1.moe.experts.7.net.0.weight
+ (1024, 256)" fillcolor=lightblue]
+	2162574813904 -> 2167519624736
+	2167519624736 [label=AccumulateGrad]
+	2167519624304 -> 2167519624064
+	2167519624304 [label=TBackward0]
+	2167519624832 -> 2167519624304
+	2162574813824 [label="transformer_encoder.layers.1.moe.experts.7.net.3.weight
+ (256, 1024)" fillcolor=lightblue]
+	2162574813824 -> 2167519624832
+	2167519624832 [label=AccumulateGrad]
+	2167519618688 -> 2167519617776
+	2167519618688 -> 2167519553856 [dir=none]
+	2167519553856 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519618688 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:       (1280, 1)"]
+	2167519620848 -> 2167519618688
+	2167519477088 -> 2167519477184
+	2162574805504 [label="transformer_encoder.layers.1.norm2.weight
+ (256)" fillcolor=lightblue]
+	2162574805504 -> 2167519477088
+	2167519477088 [label=AccumulateGrad]
+	2167519477376 -> 2167519477184
+	2162574807584 [label="transformer_encoder.layers.1.norm2.bias
+ (256)" fillcolor=lightblue]
+	2162574807584 -> 2167519477376
+	2167519477376 [label=AccumulateGrad]
+	2167519477232 -> 2167519476800
+	2167519477232 [label="TransposeBackward0
+------------------
+dim0: 1
+dim1: 0"]
+	2167519477616 -> 2167519477232
+	2167519477616 [label="ViewBackward0
+---------------------------
+self_sym_sizes: (1280, 256)"]
+	2167519624880 -> 2167519477616
+	2167519624880 -> 2167519550336 [dir=none]
+	2167519550336 [label="mat1
+ (1280, 256)" fillcolor=orange]
+	2167519624880 -> 2167519784192 [dir=none]
+	2167519784192 [label="mat2
+ (256, 256)" fillcolor=orange]
+	2167519624880 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :    (1280, 256)
+mat1_sym_strides:       (256, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :     (256, 256)
+mat2_sym_strides:       (1, 256)"]
+	2167519610000 -> 2167519624880
+	2162574803584 [label="transformer_encoder.layers.2.self_attn.out_proj.bias
+ (256)" fillcolor=lightblue]
+	2162574803584 -> 2167519610000
+	2167519610000 [label=AccumulateGrad]
+	2167519616432 -> 2167519624880
+	2167519616432 [label="ViewBackward0
+-------------------------------
+self_sym_sizes: (32, 40, 8, 32)"]
+	2167519624592 -> 2167519616432
+	2167519624592 [label=CloneBackward0]
+	2167519624688 -> 2167519624592
+	2167519624688 [label="PermuteBackward0
+------------------
+dims: (2, 0, 1, 3)"]
+	2167519624544 -> 2167519624688
+	2167519624544 -> 2167519554416 [dir=none]
+	2167519554416 [label="key
+ (40, 8, 32, 32)" fillcolor=orange]
+	2167519624544 -> 2167519785072 [dir=none]
+	2167519785072 [label="log_sumexp
+ (40, 8, 32)" fillcolor=orange]
+	2167519624544 -> 2167519785232 [dir=none]
+	2167519785232 [label="output
+ (40, 8, 32, 32)" fillcolor=orange]
+	2167519624544 -> 2167519785312 [dir=none]
+	2167519785312 [label="philox_offset
+ ()" fillcolor=orange]
+	2167519624544 -> 2167519784512 [dir=none]
+	2167519784512 [label="philox_seed
+ ()" fillcolor=orange]
+	2167519624544 -> 2167519550096 [dir=none]
+	2167519550096 [label="query
+ (40, 8, 32, 32)" fillcolor=orange]
+	2167519624544 -> 2167519554336 [dir=none]
+	2167519554336 [label="value
+ (40, 8, 32, 32)" fillcolor=orange]
+	2167519624544 [label="ScaledDotProductEfficientAttentionBackward0
+-------------------------------------------
+attn_bias    :           None
+dropout_p    :            0.0
+is_causal    :          False
+key          : [saved tensor]
+log_sumexp   : [saved tensor]
+output       : [saved tensor]
+philox_offset: [saved tensor]
+philox_seed  : [saved tensor]
+query        : [saved tensor]
+scale        :           None
+value        : [saved tensor]"]
+	2167519625120 -> 2167519624544
+	2167519625120 [label="ViewBackward0
+-----------------------------
+self_sym_sizes: (320, 32, 32)"]
+	2167519805744 -> 2167519625120
+	2167519805744 [label="TransposeBackward0
+------------------
+dim0: 0
+dim1: 1"]
+	2167519805696 -> 2167519805744
+	2167519805696 [label="ViewBackward0
+-----------------------------
+self_sym_sizes: (32, 40, 256)"]
+	2167519805888 -> 2167519805696
+	2167519805888 [label="SelectBackward0
+--------------------------------
+dim           :                0
+index         :                0
+self_sym_sizes: (3, 32, 40, 256)"]
+	2167519805504 -> 2167519805888
+	2167519805504 [label=CloneBackward0]
+	2167519806080 -> 2167519805504
+	2167519806080 [label="SqueezeBackward1
+-----------------------------------
+dim           :          4294967294
+self_sym_sizes: (3, 32, 40, 1, 256)"]
+	2167519806032 -> 2167519806080
+	2167519806032 [label="TransposeBackward0
+------------------
+dim0:          0
+dim1: 4294967294"]
+	2167519806224 -> 2167519806032
+	2167519806224 [label="UnsqueezeBackward0
+------------------
+dim: 0"]
+	2167519806368 -> 2167519806224
+	2167519806368 [label="ViewBackward0
+-----------------------------
+self_sym_sizes: (32, 40, 768)"]
+	2167519806512 -> 2167519806368
+	2167519806512 [label="AddBackward0
+------------
+alpha: 1"]
+	2167519806464 -> 2167519806512
+	2167519806464 [label="UnsafeViewBackward0
+---------------------------
+self_sym_sizes: (1280, 768)"]
+	2167519806704 -> 2167519806464
+	2167519806704 -> 2167519785392 [dir=none]
+	2167519785392 [label="mat2
+ (256, 768)" fillcolor=orange]
+	2167519806704 -> 2167519786432 [dir=none]
+	2167519786432 [label="self
+ (1280, 256)" fillcolor=orange]
+	2167519806704 [label="MmBackward0
+--------------------------------
+mat2            : [saved tensor]
+mat2_sym_sizes  :     (256, 768)
+mat2_sym_strides:       (1, 256)
+self            : [saved tensor]
+self_sym_sizes  :    (1280, 256)
+self_sym_strides:       (256, 1)"]
+	2167519807088 -> 2167519806704
+	2167519807088 [label="UnsafeViewBackward0
+-----------------------------
+self_sym_sizes: (32, 40, 256)"]
+	2167519807232 -> 2167519807088
+	2167519807232 [label=CloneBackward0]
+	2167519807184 -> 2167519807232
+	2167519807184 [label="TransposeBackward0
+------------------
+dim0: 1
+dim1: 0"]
+	2167519477184 -> 2167519807184
+	2167519806944 -> 2167519806704
+	2167519806944 [label=TBackward0]
+	2167519807328 -> 2167519806944
+	2162574805584 [label="transformer_encoder.layers.2.self_attn.in_proj_weight
+ (768, 256)" fillcolor=lightblue]
+	2162574805584 -> 2167519807328
+	2167519807328 [label=AccumulateGrad]
+	2167519806608 -> 2167519806512
+	2162574815024 [label="transformer_encoder.layers.2.self_attn.in_proj_bias
+ (768)" fillcolor=lightblue]
+	2162574815024 -> 2167519806608
+	2167519806608 [label=AccumulateGrad]
+	2167519625072 -> 2167519624544
+	2167519625072 [label="ViewBackward0
+-----------------------------
+self_sym_sizes: (320, 32, 32)"]
+	2167519805936 -> 2167519625072
+	2167519805936 [label="TransposeBackward0
+------------------
+dim0: 0
+dim1: 1"]
+	2167519805552 -> 2167519805936
+	2167519805552 [label="ViewBackward0
+-----------------------------
+self_sym_sizes: (32, 40, 256)"]
+	2167519806560 -> 2167519805552
+	2167519806560 [label="SelectBackward0
+--------------------------------
+dim           :                0
+index         :                1
+self_sym_sizes: (3, 32, 40, 256)"]
+	2167519805504 -> 2167519806560
+	2167519624928 -> 2167519624544
+	2167519624928 [label="ViewBackward0
+-----------------------------
+self_sym_sizes: (320, 32, 32)"]
+	2167519806800 -> 2167519624928
+	2167519806800 [label="TransposeBackward0
+------------------
+dim0: 0
+dim1: 1"]
+	2167519806416 -> 2167519806800
+	2167519806416 [label="ViewBackward0
+-----------------------------
+self_sym_sizes: (32, 40, 256)"]
+	2167519806848 -> 2167519806416
+	2167519806848 [label="SelectBackward0
+--------------------------------
+dim           :                0
+index         :                2
+self_sym_sizes: (3, 32, 40, 256)"]
+	2167519805504 -> 2167519806848
+	2167519617392 -> 2167519624880
+	2167519617392 [label=TBackward0]
+	2167519624976 -> 2167519617392
+	2162574803664 [label="transformer_encoder.layers.2.self_attn.out_proj.weight
+ (256, 256)" fillcolor=lightblue]
+	2162574803664 -> 2167519624976
+	2167519624976 [label=AccumulateGrad]
+	2167519476752 -> 2167519476848
+	2162574814944 [label="transformer_encoder.layers.2.norm1.weight
+ (256)" fillcolor=lightblue]
+	2162574814944 -> 2167519476752
+	2167519476752 [label=AccumulateGrad]
+	2167519477040 -> 2167519476848
+	2162574805264 [label="transformer_encoder.layers.2.norm1.bias
+ (256)" fillcolor=lightblue]
+	2162574805264 -> 2167519477040
+	2167519477040 [label=AccumulateGrad]
+	2167519476896 -> 2167519476656
+	2167519476896 [label="ViewBackward0
+---------------------------
+self_sym_sizes: (1280, 256)"]
+	2167519477664 -> 2167519476896
+	2167519477664 -> 2167519558576 [dir=none]
+	2167519558576 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519477664 [label="IndexPutBackward0
+---------------------------
+accumulate:           False
+indices   : [saved tensors]"]
+	2167519477328 -> 2167519477664
+	2167519477328 -> 2167519558096 [dir=none]
+	2167519558096 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519477328 [label="IndexPutBackward0
+---------------------------
+accumulate:           False
+indices   : [saved tensors]"]
+	2167519624784 -> 2167519477328
+	2167519624784 -> 2167519557616 [dir=none]
+	2167519557616 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519624784 [label="IndexPutBackward0
+---------------------------
+accumulate:           False
+indices   : [saved tensors]"]
+	2167519806128 -> 2167519624784
+	2167519806128 -> 2167519557136 [dir=none]
+	2167519557136 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519806128 [label="IndexPutBackward0
+---------------------------
+accumulate:           False
+indices   : [saved tensors]"]
+	2167519806752 -> 2167519806128
+	2167519806752 -> 2167519556656 [dir=none]
+	2167519556656 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519806752 [label="IndexPutBackward0
+---------------------------
+accumulate:           False
+indices   : [saved tensors]"]
+	2167519807568 -> 2167519806752
+	2167519807568 -> 2167519556176 [dir=none]
+	2167519556176 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519807568 [label="IndexPutBackward0
+---------------------------
+accumulate:           False
+indices   : [saved tensors]"]
+	2167519805792 -> 2167519807568
+	2167519805792 -> 2167519555696 [dir=none]
+	2167519555696 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519805792 [label="IndexPutBackward0
+---------------------------
+accumulate:           False
+indices   : [saved tensors]"]
+	2167519807472 -> 2167519805792
+	2167519807472 -> 2167519555216 [dir=none]
+	2167519555216 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519807472 [label="IndexPutBackward0
+---------------------------
+accumulate:           False
+indices   : [saved tensors]"]
+	2167519807712 -> 2167519807472
+	2167519807712 -> 2167519555376 [dir=none]
+	2167519555376 [label="other
+ (112, 1)" fillcolor=orange]
+	2167519807712 -> 2167519555456 [dir=none]
+	2167519555456 [label="self
+ (112, 256)" fillcolor=orange]
+	2167519807712 [label="MulBackward0
+---------------------
+other: [saved tensor]
+self : [saved tensor]"]
+	2167519807952 -> 2167519807712
+	2167519807952 -> 2167519555536 [dir=none]
+	2167519555536 [label="mat1
+ (112, 1024)" fillcolor=orange]
+	2167519807952 -> 2167519822944 [dir=none]
+	2167519822944 [label="mat2
+ (1024, 256)" fillcolor=orange]
+	2167519807952 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :    (112, 1024)
+mat1_sym_strides:      (1024, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (1024, 256)
+mat2_sym_strides:      (1, 1024)"]
+	2167519808144 -> 2167519807952
+	2162574803104 [label="transformer_encoder.layers.2.moe.experts.0.net.3.bias
+ (256)" fillcolor=lightblue]
+	2162574803104 -> 2167519808144
+	2167519808144 [label=AccumulateGrad]
+	2167519807856 -> 2167519807952
+	2167519807856 -> 2167519823504 [dir=none]
+	2167519823504 [label="result
+ (112, 1024)" fillcolor=orange]
+	2167519807856 [label="ReluBackward0
+----------------------
+result: [saved tensor]"]
+	2167519808192 -> 2167519807856
+	2167519808192 -> 2167519555296 [dir=none]
+	2167519555296 [label="mat1
+ (112, 256)" fillcolor=orange]
+	2167519808192 -> 2167519823744 [dir=none]
+	2167519823744 [label="mat2
+ (256, 1024)" fillcolor=orange]
+	2167519808192 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :     (112, 256)
+mat1_sym_strides:       (256, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (256, 1024)
+mat2_sym_strides:       (1, 256)"]
+	2167519808096 -> 2167519808192
+	2162574803024 [label="transformer_encoder.layers.2.moe.experts.0.net.0.bias
+ (1024)" fillcolor=lightblue]
+	2162574803024 -> 2167519808096
+	2167519808096 [label=AccumulateGrad]
+	2167519808288 -> 2167519808192
+	2167519808288 -> 2167519555216 [dir=none]
+	2167519555216 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519808288 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:     (1280, 256)"]
+	2167519808576 -> 2167519808288
+	2167519808576 [label="ViewBackward0
+-----------------------------
+self_sym_sizes: (40, 32, 256)"]
+	2167519476848 -> 2167519808576
+	2167519808240 -> 2167519808192
+	2167519808240 [label=TBackward0]
+	2167519808000 -> 2167519808240
+	2162574813504 [label="transformer_encoder.layers.2.moe.experts.0.net.0.weight
+ (1024, 256)" fillcolor=lightblue]
+	2162574813504 -> 2167519808000
+	2167519808000 [label=AccumulateGrad]
+	2167519808048 -> 2167519807952
+	2167519808048 [label=TBackward0]
+	2167519808720 -> 2167519808048
+	2162574803184 [label="transformer_encoder.layers.2.moe.experts.0.net.3.weight
+ (256, 1024)" fillcolor=lightblue]
+	2162574803184 -> 2167519808720
+	2167519808720 [label=AccumulateGrad]
+	2167519807904 -> 2167519807712
+	2167519807904 -> 2167519555216 [dir=none]
+	2167519555216 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519807904 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:       (1280, 1)"]
+	2167519808336 -> 2167519807904
+	2167519808336 -> 2167519825184 [dir=none]
+	2167519825184 [label="result
+ (1280, 1)" fillcolor=orange]
+	2167519808336 [label="SoftmaxBackward0
+----------------------
+dim   :     4294967295
+result: [saved tensor]"]
+	2167519808528 -> 2167519808336
+	2167519808528 -> 2167519554976 [dir=none]
+	2167519554976 [label="indices
+ (1280, 1)" fillcolor=orange]
+	2167519808528 [label="TopkBackward0
+------------------------------
+dim           :     4294967295
+indices       : [saved tensor]
+self_sym_sizes:      (1280, 8)"]
+	2167519808384 -> 2167519808528
+	2167519808384 -> 2167519554736 [dir=none]
+	2167519554736 [label="mat1
+ (1280, 256)" fillcolor=orange]
+	2167519808384 -> 2167519825424 [dir=none]
+	2167519825424 [label="mat2
+ (256, 8)" fillcolor=orange]
+	2167519808384 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :    (1280, 256)
+mat1_sym_strides:       (256, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :       (256, 8)
+mat2_sym_strides:       (1, 256)"]
+	2167519808816 -> 2167519808384
+	2162574803824 [label="transformer_encoder.layers.2.moe.gate.bias
+ (8)" fillcolor=lightblue]
+	2162574803824 -> 2167519808816
+	2167519808816 [label=AccumulateGrad]
+	2167519808576 -> 2167519808384
+	2167519808864 -> 2167519808384
+	2167519808864 [label=TBackward0]
+	2167519809104 -> 2167519808864
+	2162574805344 [label="transformer_encoder.layers.2.moe.gate.weight
+ (8, 256)" fillcolor=lightblue]
+	2162574805344 -> 2167519809104
+	2167519809104 [label=AccumulateGrad]
+	2167519807424 -> 2167519805792
+	2167519807424 -> 2167519555856 [dir=none]
+	2167519555856 [label="other
+ (107, 1)" fillcolor=orange]
+	2167519807424 -> 2167519555936 [dir=none]
+	2167519555936 [label="self
+ (107, 256)" fillcolor=orange]
+	2167519807424 [label="MulBackward0
+---------------------
+other: [saved tensor]
+self : [saved tensor]"]
+	2167519808672 -> 2167519807424
+	2167519808672 -> 2167519556016 [dir=none]
+	2167519556016 [label="mat1
+ (107, 1024)" fillcolor=orange]
+	2167519808672 -> 2167519826224 [dir=none]
+	2167519826224 [label="mat2
+ (1024, 256)" fillcolor=orange]
+	2167519808672 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :    (107, 1024)
+mat1_sym_strides:      (1024, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (1024, 256)
+mat2_sym_strides:      (1, 1024)"]
+	2167519808960 -> 2167519808672
+	2162574813024 [label="transformer_encoder.layers.2.moe.experts.1.net.3.bias
+ (256)" fillcolor=lightblue]
+	2162574813024 -> 2167519808960
+	2167519808960 [label=AccumulateGrad]
+	2167519808624 -> 2167519808672
+	2167519808624 -> 2167519826784 [dir=none]
+	2167519826784 [label="result
+ (107, 1024)" fillcolor=orange]
+	2167519808624 [label="ReluBackward0
+----------------------
+result: [saved tensor]"]
+	2167519809056 -> 2167519808624
+	2167519809056 -> 2167519555776 [dir=none]
+	2167519555776 [label="mat1
+ (107, 256)" fillcolor=orange]
+	2167519809056 -> 2167519827024 [dir=none]
+	2167519827024 [label="mat2
+ (256, 1024)" fillcolor=orange]
+	2167519809056 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :     (107, 256)
+mat1_sym_strides:       (256, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (256, 1024)
+mat2_sym_strides:       (1, 256)"]
+	2167519809200 -> 2167519809056
+	2162574813584 [label="transformer_encoder.layers.2.moe.experts.1.net.0.bias
+ (1024)" fillcolor=lightblue]
+	2162574813584 -> 2167519809200
+	2167519809200 [label=AccumulateGrad]
+	2167519808480 -> 2167519809056
+	2167519808480 -> 2167519555696 [dir=none]
+	2167519555696 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519808480 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:     (1280, 256)"]
+	2167519808576 -> 2167519808480
+	2167519809008 -> 2167519809056
+	2167519809008 [label=TBackward0]
+	2167519809344 -> 2167519809008
+	2162574813184 [label="transformer_encoder.layers.2.moe.experts.1.net.0.weight
+ (1024, 256)" fillcolor=lightblue]
+	2162574813184 -> 2167519809344
+	2167519809344 [label=AccumulateGrad]
+	2167519808432 -> 2167519808672
+	2167519808432 [label=TBackward0]
+	2167519809440 -> 2167519808432
+	2162574813104 [label="transformer_encoder.layers.2.moe.experts.1.net.3.weight
+ (256, 1024)" fillcolor=lightblue]
+	2162574813104 -> 2167519809440
+	2167519809440 [label=AccumulateGrad]
+	2167519807760 -> 2167519807424
+	2167519807760 -> 2167519555696 [dir=none]
+	2167519555696 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519807760 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:       (1280, 1)"]
+	2167519808336 -> 2167519807760
+	2167519807616 -> 2167519807568
+	2167519807616 -> 2167519556336 [dir=none]
+	2167519556336 [label="other
+ (89, 1)" fillcolor=orange]
+	2167519807616 -> 2167519556416 [dir=none]
+	2167519556416 [label="self
+ (89, 256)" fillcolor=orange]
+	2167519807616 [label="MulBackward0
+---------------------
+other: [saved tensor]
+self : [saved tensor]"]
+	2167519809152 -> 2167519807616
+	2167519809152 -> 2167519556496 [dir=none]
+	2167519556496 [label="mat1
+ (89, 1024)" fillcolor=orange]
+	2167519809152 -> 2167519828464 [dir=none]
+	2167519828464 [label="mat2
+ (1024, 256)" fillcolor=orange]
+	2167519809152 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :     (89, 1024)
+mat1_sym_strides:      (1024, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (1024, 256)
+mat2_sym_strides:      (1, 1024)"]
+	2167519809536 -> 2167519809152
+	2162574812544 [label="transformer_encoder.layers.2.moe.experts.2.net.3.bias
+ (256)" fillcolor=lightblue]
+	2162574812544 -> 2167519809536
+	2167519809536 [label=AccumulateGrad]
+	2167519809248 -> 2167519809152
+	2167519809248 -> 2167519828944 [dir=none]
+	2167519828944 [label="result
+ (89, 1024)" fillcolor=orange]
+	2167519809248 [label="ReluBackward0
+----------------------
+result: [saved tensor]"]
+	2167519808912 -> 2167519809248
+	2167519808912 -> 2167519556256 [dir=none]
+	2167519556256 [label="mat1
+ (89, 256)" fillcolor=orange]
+	2167519808912 -> 2167519829184 [dir=none]
+	2167519829184 [label="mat2
+ (256, 1024)" fillcolor=orange]
+	2167519808912 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :      (89, 256)
+mat1_sym_strides:       (256, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (256, 1024)
+mat2_sym_strides:       (1, 256)"]
+	2167519809488 -> 2167519808912
+	2162574813264 [label="transformer_encoder.layers.2.moe.experts.2.net.0.bias
+ (1024)" fillcolor=lightblue]
+	2162574813264 -> 2167519809488
+	2167519809488 [label=AccumulateGrad]
+	2167519809584 -> 2167519808912
+	2167519809584 -> 2167519556176 [dir=none]
+	2167519556176 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519809584 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:     (1280, 256)"]
+	2167519808576 -> 2167519809584
+	2167519809296 -> 2167519808912
+	2167519809296 [label=TBackward0]
+	2167519809824 -> 2167519809296
+	2162574812864 [label="transformer_encoder.layers.2.moe.experts.2.net.0.weight
+ (1024, 256)" fillcolor=lightblue]
+	2162574812864 -> 2167519809824
+	2167519809824 [label=AccumulateGrad]
+	2167519809392 -> 2167519809152
+	2167519809392 [label=TBackward0]
+	2167519809920 -> 2167519809392
+	2162574812624 [label="transformer_encoder.layers.2.moe.experts.2.net.3.weight
+ (256, 1024)" fillcolor=lightblue]
+	2162574812624 -> 2167519809920
+	2167519809920 [label=AccumulateGrad]
+	2167519807808 -> 2167519807616
+	2167519807808 -> 2167519556176 [dir=none]
+	2167519556176 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519807808 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:       (1280, 1)"]
+	2167519808336 -> 2167519807808
+	2167519807136 -> 2167519806752
+	2167519807136 -> 2167519556816 [dir=none]
+	2167519556816 [label="other
+ (233, 1)" fillcolor=orange]
+	2167519807136 -> 2167519556896 [dir=none]
+	2167519556896 [label="self
+ (233, 256)" fillcolor=orange]
+	2167519807136 [label="MulBackward0
+---------------------
+other: [saved tensor]
+self : [saved tensor]"]
+	2167519809632 -> 2167519807136
+	2167519809632 -> 2167519556976 [dir=none]
+	2167519556976 [label="mat1
+ (233, 1024)" fillcolor=orange]
+	2167519809632 -> 2167519830624 [dir=none]
+	2167519830624 [label="mat2
+ (1024, 256)" fillcolor=orange]
+	2167519809632 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :    (233, 1024)
+mat1_sym_strides:      (1024, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (1024, 256)
+mat2_sym_strides:      (1, 1024)"]
+	2167519810016 -> 2167519809632
+	2162574812384 [label="transformer_encoder.layers.2.moe.experts.3.net.3.bias
+ (256)" fillcolor=lightblue]
+	2162574812384 -> 2167519810016
+	2167519810016 [label=AccumulateGrad]
+	2167519809968 -> 2167519809632
+	2167519809968 -> 2167519831104 [dir=none]
+	2167519831104 [label="result
+ (233, 1024)" fillcolor=orange]
+	2167519809968 [label="ReluBackward0
+----------------------
+result: [saved tensor]"]
+	2167519809680 -> 2167519809968
+	2167519809680 -> 2167519556736 [dir=none]
+	2167519556736 [label="mat1
+ (233, 256)" fillcolor=orange]
+	2167519809680 -> 2167519831344 [dir=none]
+	2167519831344 [label="mat2
+ (256, 1024)" fillcolor=orange]
+	2167519809680 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :     (233, 256)
+mat1_sym_strides:       (256, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (256, 1024)
+mat2_sym_strides:       (1, 256)"]
+	2167519809776 -> 2167519809680
+	2162574812944 [label="transformer_encoder.layers.2.moe.experts.3.net.0.bias
+ (1024)" fillcolor=lightblue]
+	2162574812944 -> 2167519809776
+	2167519809776 [label=AccumulateGrad]
+	2167519810064 -> 2167519809680
+	2167519810064 -> 2167519556656 [dir=none]
+	2167519556656 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519810064 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:     (1280, 256)"]
+	2167519808576 -> 2167519810064
+	2167519808768 -> 2167519809680
+	2167519808768 [label=TBackward0]
+	2167519810304 -> 2167519808768
+	2162574819104 [label="transformer_encoder.layers.2.moe.experts.3.net.0.weight
+ (1024, 256)" fillcolor=lightblue]
+	2162574819104 -> 2167519810304
+	2167519810304 [label=AccumulateGrad]
+	2167519809872 -> 2167519809632
+	2167519809872 [label=TBackward0]
+	2167519810400 -> 2167519809872
+	2162574812464 [label="transformer_encoder.layers.2.moe.experts.3.net.3.weight
+ (256, 1024)" fillcolor=lightblue]
+	2162574812464 -> 2167519810400
+	2167519810400 [label=AccumulateGrad]
+	2167519807664 -> 2167519807136
+	2167519807664 -> 2167519556656 [dir=none]
+	2167519556656 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519807664 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:       (1280, 1)"]
+	2167519808336 -> 2167519807664
+	2167519805648 -> 2167519806128
+	2167519805648 -> 2167519557296 [dir=none]
+	2167519557296 [label="other
+ (96, 1)" fillcolor=orange]
+	2167519805648 -> 2167519557376 [dir=none]
+	2167519557376 [label="self
+ (96, 256)" fillcolor=orange]
+	2167519805648 [label="MulBackward0
+---------------------
+other: [saved tensor]
+self : [saved tensor]"]
+	2167519810112 -> 2167519805648
+	2167519810112 -> 2167519557456 [dir=none]
+	2167519557456 [label="mat1
+ (96, 1024)" fillcolor=orange]
+	2167519810112 -> 2167519832784 [dir=none]
+	2167519832784 [label="mat2
+ (1024, 256)" fillcolor=orange]
+	2167519810112 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :     (96, 1024)
+mat1_sym_strides:      (1024, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (1024, 256)
+mat2_sym_strides:      (1, 1024)"]
+	2167519810496 -> 2167519810112
+	2162574812224 [label="transformer_encoder.layers.2.moe.experts.4.net.3.bias
+ (256)" fillcolor=lightblue]
+	2162574812224 -> 2167519810496
+	2167519810496 [label=AccumulateGrad]
+	2167519810208 -> 2167519810112
+	2167519810208 -> 2167519833264 [dir=none]
+	2167519833264 [label="result
+ (96, 1024)" fillcolor=orange]
+	2167519810208 [label="ReluBackward0
+----------------------
+result: [saved tensor]"]
+	2167519810160 -> 2167519810208
+	2167519810160 -> 2167519557216 [dir=none]
+	2167519557216 [label="mat1
+ (96, 256)" fillcolor=orange]
+	2167519810160 -> 2167519833504 [dir=none]
+	2167519833504 [label="mat2
+ (256, 1024)" fillcolor=orange]
+	2167519810160 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :      (96, 256)
+mat1_sym_strides:       (256, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (256, 1024)
+mat2_sym_strides:       (1, 256)"]
+	2167519810448 -> 2167519810160
+	2162574819184 [label="transformer_encoder.layers.2.moe.experts.4.net.0.bias
+ (1024)" fillcolor=lightblue]
+	2162574819184 -> 2167519810448
+	2167519810448 [label=AccumulateGrad]
+	2167519810544 -> 2167519810160
+	2167519810544 -> 2167519557136 [dir=none]
+	2167519557136 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519810544 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:     (1280, 256)"]
+	2167519808576 -> 2167519810544
+	2167519810256 -> 2167519810160
+	2167519810256 [label=TBackward0]
+	2167519810784 -> 2167519810256
+	2162574818944 [label="transformer_encoder.layers.2.moe.experts.4.net.0.weight
+ (1024, 256)" fillcolor=lightblue]
+	2162574818944 -> 2167519810784
+	2167519810784 [label=AccumulateGrad]
+	2167519810352 -> 2167519810112
+	2167519810352 [label=TBackward0]
+	2167519810880 -> 2167519810352
+	2162574812304 [label="transformer_encoder.layers.2.moe.experts.4.net.3.weight
+ (256, 1024)" fillcolor=lightblue]
+	2162574812304 -> 2167519810880
+	2167519810880 [label=AccumulateGrad]
+	2167519807520 -> 2167519805648
+	2167519807520 -> 2167519557136 [dir=none]
+	2167519557136 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519807520 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:       (1280, 1)"]
+	2167519808336 -> 2167519807520
+	2167519805840 -> 2167519624784
+	2167519805840 -> 2167519557776 [dir=none]
+	2167519557776 [label="other
+ (205, 1)" fillcolor=orange]
+	2167519805840 -> 2167519557856 [dir=none]
+	2167519557856 [label="self
+ (205, 256)" fillcolor=orange]
+	2167519805840 [label="MulBackward0
+---------------------
+other: [saved tensor]
+self : [saved tensor]"]
+	2167519810592 -> 2167519805840
+	2167519810592 -> 2167519557936 [dir=none]
+	2167519557936 [label="mat1
+ (205, 1024)" fillcolor=orange]
+	2167519810592 -> 2167519834944 [dir=none]
+	2167519834944 [label="mat2
+ (1024, 256)" fillcolor=orange]
+	2167519810592 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :    (205, 1024)
+mat1_sym_strides:      (1024, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (1024, 256)
+mat2_sym_strides:      (1, 1024)"]
+	2167519810976 -> 2167519810592
+	2162574812064 [label="transformer_encoder.layers.2.moe.experts.5.net.3.bias
+ (256)" fillcolor=lightblue]
+	2162574812064 -> 2167519810976
+	2167519810976 [label=AccumulateGrad]
+	2167519810928 -> 2167519810592
+	2167519810928 -> 2167519835424 [dir=none]
+	2167519835424 [label="result
+ (205, 1024)" fillcolor=orange]
+	2167519810928 [label="ReluBackward0
+----------------------
+result: [saved tensor]"]
+	2167519810640 -> 2167519810928
+	2167519810640 -> 2167519557696 [dir=none]
+	2167519557696 [label="mat1
+ (205, 256)" fillcolor=orange]
+	2167519810640 -> 2167519835664 [dir=none]
+	2167519835664 [label="mat2
+ (256, 1024)" fillcolor=orange]
+	2167519810640 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :     (205, 256)
+mat1_sym_strides:       (256, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (256, 1024)
+mat2_sym_strides:       (1, 256)"]
+	2167519810736 -> 2167519810640
+	2162574819024 [label="transformer_encoder.layers.2.moe.experts.5.net.0.bias
+ (1024)" fillcolor=lightblue]
+	2162574819024 -> 2167519810736
+	2167519810736 [label=AccumulateGrad]
+	2167519811024 -> 2167519810640
+	2167519811024 -> 2167519557616 [dir=none]
+	2167519557616 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519811024 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:     (1280, 256)"]
+	2167519808576 -> 2167519811024
+	2167519809728 -> 2167519810640
+	2167519809728 [label=TBackward0]
+	2167519811264 -> 2167519809728
+	2162574818784 [label="transformer_encoder.layers.2.moe.experts.5.net.0.weight
+ (1024, 256)" fillcolor=lightblue]
+	2162574818784 -> 2167519811264
+	2167519811264 [label=AccumulateGrad]
+	2167519810832 -> 2167519810592
+	2167519810832 [label=TBackward0]
+	2167519811360 -> 2167519810832
+	2162574812144 [label="transformer_encoder.layers.2.moe.experts.5.net.3.weight
+ (256, 1024)" fillcolor=lightblue]
+	2162574812144 -> 2167519811360
+	2167519811360 [label=AccumulateGrad]
+	2167519807280 -> 2167519805840
+	2167519807280 -> 2167519557616 [dir=none]
+	2167519557616 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519807280 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:       (1280, 1)"]
+	2167519808336 -> 2167519807280
+	2167519625168 -> 2167519477328
+	2167519625168 -> 2167519558256 [dir=none]
+	2167519558256 [label="other
+ (184, 1)" fillcolor=orange]
+	2167519625168 -> 2167519558336 [dir=none]
+	2167519558336 [label="self
+ (184, 256)" fillcolor=orange]
+	2167519625168 [label="MulBackward0
+---------------------
+other: [saved tensor]
+self : [saved tensor]"]
+	2167519811072 -> 2167519625168
+	2167519811072 -> 2167519558416 [dir=none]
+	2167519558416 [label="mat1
+ (184, 1024)" fillcolor=orange]
+	2167519811072 -> 2167519837104 [dir=none]
+	2167519837104 [label="mat2
+ (1024, 256)" fillcolor=orange]
+	2167519811072 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :    (184, 1024)
+mat1_sym_strides:      (1024, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (1024, 256)
+mat2_sym_strides:      (1, 1024)"]
+	2167519811456 -> 2167519811072
+	2162574811904 [label="transformer_encoder.layers.2.moe.experts.6.net.3.bias
+ (256)" fillcolor=lightblue]
+	2162574811904 -> 2167519811456
+	2167519811456 [label=AccumulateGrad]
+	2167519811408 -> 2167519811072
+	2167519811408 -> 2167519837584 [dir=none]
+	2167519837584 [label="result
+ (184, 1024)" fillcolor=orange]
+	2167519811408 [label="ReluBackward0
+----------------------
+result: [saved tensor]"]
+	2167519811120 -> 2167519811408
+	2167519811120 -> 2167519558176 [dir=none]
+	2167519558176 [label="mat1
+ (184, 256)" fillcolor=orange]
+	2167519811120 -> 2167519837824 [dir=none]
+	2167519837824 [label="mat2
+ (256, 1024)" fillcolor=orange]
+	2167519811120 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :     (184, 256)
+mat1_sym_strides:       (256, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (256, 1024)
+mat2_sym_strides:       (1, 256)"]
+	2167519810688 -> 2167519811120
+	2162574818864 [label="transformer_encoder.layers.2.moe.experts.6.net.0.bias
+ (1024)" fillcolor=lightblue]
+	2162574818864 -> 2167519810688
+	2167519810688 [label=AccumulateGrad]
+	2167519811504 -> 2167519811120
+	2167519811504 -> 2167519558096 [dir=none]
+	2167519558096 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519811504 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:     (1280, 256)"]
+	2167519808576 -> 2167519811504
+	2167519811216 -> 2167519811120
+	2167519811216 [label=TBackward0]
+	2167519811744 -> 2167519811216
+	2162574818624 [label="transformer_encoder.layers.2.moe.experts.6.net.0.weight
+ (1024, 256)" fillcolor=lightblue]
+	2162574818624 -> 2167519811744
+	2167519811744 [label=AccumulateGrad]
+	2167519811312 -> 2167519811072
+	2167519811312 [label=TBackward0]
+	2167519811840 -> 2167519811312
+	2162574811984 [label="transformer_encoder.layers.2.moe.experts.6.net.3.weight
+ (256, 1024)" fillcolor=lightblue]
+	2162574811984 -> 2167519811840
+	2167519811840 [label=AccumulateGrad]
+	2167519807040 -> 2167519625168
+	2167519807040 -> 2167519558096 [dir=none]
+	2167519558096 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519807040 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:       (1280, 1)"]
+	2167519808336 -> 2167519807040
+	2167519624640 -> 2167519477664
+	2167519624640 -> 2167519558736 [dir=none]
+	2167519558736 [label="other
+ (254, 1)" fillcolor=orange]
+	2167519624640 -> 2167519558816 [dir=none]
+	2167519558816 [label="self
+ (254, 256)" fillcolor=orange]
+	2167519624640 [label="MulBackward0
+---------------------
+other: [saved tensor]
+self : [saved tensor]"]
+	2167519623680 -> 2167519624640
+	2167519623680 -> 2167519558896 [dir=none]
+	2167519558896 [label="mat1
+ (254, 1024)" fillcolor=orange]
+	2167519623680 -> 2167519872096 [dir=none]
+	2167519872096 [label="mat2
+ (1024, 256)" fillcolor=orange]
+	2167519623680 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :    (254, 1024)
+mat1_sym_strides:      (1024, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (1024, 256)
+mat2_sym_strides:      (1, 1024)"]
+	2167519811936 -> 2167519623680
+	2162574811744 [label="transformer_encoder.layers.2.moe.experts.7.net.3.bias
+ (256)" fillcolor=lightblue]
+	2162574811744 -> 2167519811936
+	2167519811936 [label=AccumulateGrad]
+	2167519811888 -> 2167519623680
+	2167519811888 -> 2167519872576 [dir=none]
+	2167519872576 [label="result
+ (254, 1024)" fillcolor=orange]
+	2167519811888 [label="ReluBackward0
+----------------------
+result: [saved tensor]"]
+	2167519811600 -> 2167519811888
+	2167519811600 -> 2167519558656 [dir=none]
+	2167519558656 [label="mat1
+ (254, 256)" fillcolor=orange]
+	2167519811600 -> 2167519872816 [dir=none]
+	2167519872816 [label="mat2
+ (256, 1024)" fillcolor=orange]
+	2167519811600 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :     (254, 256)
+mat1_sym_strides:       (256, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (256, 1024)
+mat2_sym_strides:       (1, 256)"]
+	2167519811168 -> 2167519811600
+	2162574818704 [label="transformer_encoder.layers.2.moe.experts.7.net.0.bias
+ (1024)" fillcolor=lightblue]
+	2162574818704 -> 2167519811168
+	2167519811168 [label=AccumulateGrad]
+	2167519811984 -> 2167519811600
+	2167519811984 -> 2167519558576 [dir=none]
+	2167519558576 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519811984 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:     (1280, 256)"]
+	2167519808576 -> 2167519811984
+	2167519811696 -> 2167519811600
+	2167519811696 [label=TBackward0]
+	2167519812224 -> 2167519811696
+	2162574818464 [label="transformer_encoder.layers.2.moe.experts.7.net.0.weight
+ (1024, 256)" fillcolor=lightblue]
+	2162574818464 -> 2167519812224
+	2167519812224 [label=AccumulateGrad]
+	2167519811792 -> 2167519623680
+	2167519811792 [label=TBackward0]
+	2167519812320 -> 2167519811792
+	2162574811824 [label="transformer_encoder.layers.2.moe.experts.7.net.3.weight
+ (256, 1024)" fillcolor=lightblue]
+	2162574811824 -> 2167519812320
+	2167519812320 [label=AccumulateGrad]
+	2167519811552 -> 2167519624640
+	2167519811552 -> 2167519558576 [dir=none]
+	2167519558576 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519811552 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:       (1280, 1)"]
+	2167519808336 -> 2167519811552
+	2167519476608 -> 2167519476368
+	2162574813664 [label="transformer_encoder.layers.2.norm2.weight
+ (256)" fillcolor=lightblue]
+	2162574813664 -> 2167519476608
+	2167519476608 [label=AccumulateGrad]
+	2167519476704 -> 2167519476368
+	2162574805184 [label="transformer_encoder.layers.2.norm2.bias
+ (256)" fillcolor=lightblue]
+	2162574805184 -> 2167519476704
+	2167519476704 [label=AccumulateGrad]
+	2167519476320 -> 2167519476224
+	2167519476320 [label="TransposeBackward0
+------------------
+dim0: 1
+dim1: 0"]
+	2167519476944 -> 2167519476320
+	2167519476944 [label="ViewBackward0
+---------------------------
+self_sym_sizes: (1280, 256)"]
+	2167519625024 -> 2167519476944
+	2167519625024 -> 2167519555056 [dir=none]
+	2167519555056 [label="mat1
+ (1280, 256)" fillcolor=orange]
+	2167519625024 -> 2167519874656 [dir=none]
+	2167519874656 [label="mat2
+ (256, 256)" fillcolor=orange]
+	2167519625024 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :    (1280, 256)
+mat1_sym_strides:       (256, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :     (256, 256)
+mat2_sym_strides:       (1, 256)"]
+	2167519812272 -> 2167519625024
+	2162574818304 [label="transformer_encoder.layers.3.self_attn.out_proj.bias
+ (256)" fillcolor=lightblue]
+	2162574818304 -> 2167519812272
+	2167519812272 [label=AccumulateGrad]
+	2167519812032 -> 2167519625024
+	2167519812032 [label="ViewBackward0
+-------------------------------
+self_sym_sizes: (32, 40, 8, 32)"]
+	2167519812080 -> 2167519812032
+	2167519812080 [label=CloneBackward0]
+	2167519811648 -> 2167519812080
+	2167519811648 [label="PermuteBackward0
+------------------
+dims: (2, 0, 1, 3)"]
+	2167519812368 -> 2167519811648
+	2167519812368 -> 2167519559136 [dir=none]
+	2167519559136 [label="key
+ (40, 8, 32, 32)" fillcolor=orange]
+	2167519812368 -> 2167519875536 [dir=none]
+	2167519875536 [label="log_sumexp
+ (40, 8, 32)" fillcolor=orange]
+	2167519812368 -> 2167519875696 [dir=none]
+	2167519875696 [label="output
+ (40, 8, 32, 32)" fillcolor=orange]
+	2167519812368 -> 2167519875776 [dir=none]
+	2167519875776 [label="philox_offset
+ ()" fillcolor=orange]
+	2167519812368 -> 2167519874976 [dir=none]
+	2167519874976 [label="philox_seed
+ ()" fillcolor=orange]
+	2167519812368 -> 2167519554816 [dir=none]
+	2167519554816 [label="query
+ (40, 8, 32, 32)" fillcolor=orange]
+	2167519812368 -> 2167519559056 [dir=none]
+	2167519559056 [label="value
+ (40, 8, 32, 32)" fillcolor=orange]
+	2167519812368 [label="ScaledDotProductEfficientAttentionBackward0
+-------------------------------------------
+attn_bias    :           None
+dropout_p    :            0.0
+is_causal    :          False
+key          : [saved tensor]
+log_sumexp   : [saved tensor]
+output       : [saved tensor]
+philox_offset: [saved tensor]
+philox_seed  : [saved tensor]
+query        : [saved tensor]
+scale        :           None
+value        : [saved tensor]"]
+	2167519812656 -> 2167519812368
+	2167519812656 [label="ViewBackward0
+-----------------------------
+self_sym_sizes: (320, 32, 32)"]
+	2167519812896 -> 2167519812656
+	2167519812896 [label="TransposeBackward0
+------------------
+dim0: 0
+dim1: 1"]
+	2167519812848 -> 2167519812896
+	2167519812848 [label="ViewBackward0
+-----------------------------
+self_sym_sizes: (32, 40, 256)"]
+	2167519812704 -> 2167519812848
+	2167519812704 [label="SelectBackward0
+--------------------------------
+dim           :                0
+index         :                0
+self_sym_sizes: (3, 32, 40, 256)"]
+	2167519813088 -> 2167519812704
+	2167519813088 [label=CloneBackward0]
+	2167519813280 -> 2167519813088
+	2167519813280 [label="SqueezeBackward1
+-----------------------------------
+dim           :          4294967294
+self_sym_sizes: (3, 32, 40, 1, 256)"]
+	2167519813232 -> 2167519813280
+	2167519813232 [label="TransposeBackward0
+------------------
+dim0:          0
+dim1: 4294967294"]
+	2167519813424 -> 2167519813232
+	2167519813424 [label="UnsqueezeBackward0
+------------------
+dim: 0"]
+	2167519813568 -> 2167519813424
+	2167519813568 [label="ViewBackward0
+-----------------------------
+self_sym_sizes: (32, 40, 768)"]
+	2167519813712 -> 2167519813568
+	2167519813712 [label="AddBackward0
+------------
+alpha: 1"]
+	2167519813664 -> 2167519813712
+	2167519813664 [label="UnsafeViewBackward0
+---------------------------
+self_sym_sizes: (1280, 768)"]
+	2167519813904 -> 2167519813664
+	2167519813904 -> 2167519875856 [dir=none]
+	2167519875856 [label="mat2
+ (256, 768)" fillcolor=orange]
+	2167519813904 -> 2167519876896 [dir=none]
+	2167519876896 [label="self
+ (1280, 256)" fillcolor=orange]
+	2167519813904 [label="MmBackward0
+--------------------------------
+mat2            : [saved tensor]
+mat2_sym_sizes  :     (256, 768)
+mat2_sym_strides:       (1, 256)
+self            : [saved tensor]
+self_sym_sizes  :    (1280, 256)
+self_sym_strides:       (256, 1)"]
+	2167519814288 -> 2167519813904
+	2167519814288 [label="UnsafeViewBackward0
+-----------------------------
+self_sym_sizes: (32, 40, 256)"]
+	2167519814432 -> 2167519814288
+	2167519814432 [label=CloneBackward0]
+	2167519814384 -> 2167519814432
+	2167519814384 [label="TransposeBackward0
+------------------
+dim0: 1
+dim1: 0"]
+	2167519476368 -> 2167519814384
+	2167519814144 -> 2167519813904
+	2167519814144 [label=TBackward0]
+	2167519814528 -> 2167519814144
+	2162574813744 [label="transformer_encoder.layers.3.self_attn.in_proj_weight
+ (768, 256)" fillcolor=lightblue]
+	2162574813744 -> 2167519814528
+	2167519814528 [label=AccumulateGrad]
+	2167519813808 -> 2167519813712
+	2162574803264 [label="transformer_encoder.layers.3.self_attn.in_proj_bias
+ (768)" fillcolor=lightblue]
+	2162574803264 -> 2167519813808
+	2167519813808 [label=AccumulateGrad]
+	2167519812560 -> 2167519812368
+	2167519812560 [label="ViewBackward0
+-----------------------------
+self_sym_sizes: (320, 32, 32)"]
+	2167519813136 -> 2167519812560
+	2167519813136 [label="TransposeBackward0
+------------------
+dim0: 0
+dim1: 1"]
+	2167519812608 -> 2167519813136
+	2167519812608 [label="ViewBackward0
+-----------------------------
+self_sym_sizes: (32, 40, 256)"]
+	2167519813760 -> 2167519812608
+	2167519813760 [label="SelectBackward0
+--------------------------------
+dim           :                0
+index         :                1
+self_sym_sizes: (3, 32, 40, 256)"]
+	2167519813088 -> 2167519813760
+	2167519812416 -> 2167519812368
+	2167519812416 [label="ViewBackward0
+-----------------------------
+self_sym_sizes: (320, 32, 32)"]
+	2167519814000 -> 2167519812416
+	2167519814000 [label="TransposeBackward0
+------------------
+dim0: 0
+dim1: 1"]
+	2167519813616 -> 2167519814000
+	2167519813616 [label="ViewBackward0
+-----------------------------
+self_sym_sizes: (32, 40, 256)"]
+	2167519814048 -> 2167519813616
+	2167519814048 [label="SelectBackward0
+--------------------------------
+dim           :                0
+index         :                2
+self_sym_sizes: (3, 32, 40, 256)"]
+	2167519813088 -> 2167519814048
+	2167519812128 -> 2167519625024
+	2167519812128 [label=TBackward0]
+	2167519812464 -> 2167519812128
+	2162574818384 [label="transformer_encoder.layers.3.self_attn.out_proj.weight
+ (256, 256)" fillcolor=lightblue]
+	2162574818384 -> 2167519812464
+	2167519812464 [label=AccumulateGrad]
+	2167519476176 -> 2167519476272
+	2162574803424 [label="transformer_encoder.layers.3.norm1.weight
+ (256)" fillcolor=lightblue]
+	2162574803424 -> 2167519476176
+	2167519476176 [label=AccumulateGrad]
+	2167519476560 -> 2167519476272
+	2162574813344 [label="transformer_encoder.layers.3.norm1.bias
+ (256)" fillcolor=lightblue]
+	2162574813344 -> 2167519476560
+	2167519476560 [label=AccumulateGrad]
+	2167519476080 -> 2167519475840
+	2167519476080 [label="ViewBackward0
+---------------------------
+self_sym_sizes: (1280, 256)"]
+	2167519476992 -> 2167519476080
+	2167519476992 -> 2167519661664 [dir=none]
+	2167519661664 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519476992 [label="IndexPutBackward0
+---------------------------
+accumulate:           False
+indices   : [saved tensors]"]
+	2167519476464 -> 2167519476992
+	2167519476464 -> 2167519661184 [dir=none]
+	2167519661184 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519476464 [label="IndexPutBackward0
+---------------------------
+accumulate:           False
+indices   : [saved tensors]"]
+	2167519805984 -> 2167519476464
+	2167519805984 -> 2167519660704 [dir=none]
+	2167519660704 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519805984 [label="IndexPutBackward0
+---------------------------
+accumulate:           False
+indices   : [saved tensors]"]
+	2167519813040 -> 2167519805984
+	2167519813040 -> 2167519660224 [dir=none]
+	2167519660224 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519813040 [label="IndexPutBackward0
+---------------------------
+accumulate:           False
+indices   : [saved tensors]"]
+	2167519813952 -> 2167519813040
+	2167519813952 -> 2167519659744 [dir=none]
+	2167519659744 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519813952 [label="IndexPutBackward0
+---------------------------
+accumulate:           False
+indices   : [saved tensors]"]
+	2167519814768 -> 2167519813952
+	2167519814768 -> 2167519659264 [dir=none]
+	2167519659264 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519814768 [label="IndexPutBackward0
+---------------------------
+accumulate:           False
+indices   : [saved tensors]"]
+	2167519812944 -> 2167519814768
+	2167519812944 -> 2167519658784 [dir=none]
+	2167519658784 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519812944 [label="IndexPutBackward0
+---------------------------
+accumulate:           False
+indices   : [saved tensors]"]
+	2167519814672 -> 2167519812944
+	2167519814672 -> 2167519658304 [dir=none]
+	2167519658304 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519814672 [label="IndexPutBackward0
+---------------------------
+accumulate:           False
+indices   : [saved tensors]"]
+	2167519814912 -> 2167519814672
+	2167519814912 -> 2167519658464 [dir=none]
+	2167519658464 [label="other
+ (33, 1)" fillcolor=orange]
+	2167519814912 -> 2167519658544 [dir=none]
+	2167519658544 [label="self
+ (33, 256)" fillcolor=orange]
+	2167519814912 [label="MulBackward0
+---------------------
+other: [saved tensor]
+self : [saved tensor]"]
+	2167519815152 -> 2167519814912
+	2167519815152 -> 2167519658624 [dir=none]
+	2167519658624 [label="mat1
+ (33, 1024)" fillcolor=orange]
+	2167519815152 -> 2167519880576 [dir=none]
+	2167519880576 [label="mat2
+ (1024, 256)" fillcolor=orange]
+	2167519815152 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :     (33, 1024)
+mat1_sym_strides:      (1024, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (1024, 256)
+mat2_sym_strides:      (1, 1024)"]
+	2167519815344 -> 2167519815152
+	2164499524544 [label="transformer_encoder.layers.3.moe.experts.0.net.3.bias
+ (256)" fillcolor=lightblue]
+	2164499524544 -> 2167519815344
+	2167519815344 [label=AccumulateGrad]
+	2167519815200 -> 2167519815152
+	2167519815200 -> 2167519881136 [dir=none]
+	2167519881136 [label="result
+ (33, 1024)" fillcolor=orange]
+	2167519815200 [label="ReluBackward0
+----------------------
+result: [saved tensor]"]
+	2167519815392 -> 2167519815200
+	2167519815392 -> 2167519658384 [dir=none]
+	2167519658384 [label="mat1
+ (33, 256)" fillcolor=orange]
+	2167519815392 -> 2167519881376 [dir=none]
+	2167519881376 [label="mat2
+ (256, 1024)" fillcolor=orange]
+	2167519815392 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :      (33, 256)
+mat1_sym_strides:       (256, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (256, 1024)
+mat2_sym_strides:       (1, 256)"]
+	2167519815056 -> 2167519815392
+	2164499525824 [label="transformer_encoder.layers.3.moe.experts.0.net.0.bias
+ (1024)" fillcolor=lightblue]
+	2164499525824 -> 2167519815056
+	2167519815056 [label=AccumulateGrad]
+	2167519815488 -> 2167519815392
+	2167519815488 -> 2167519658304 [dir=none]
+	2167519658304 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519815488 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:     (1280, 256)"]
+	2167519815776 -> 2167519815488
+	2167519815776 [label="ViewBackward0
+-----------------------------
+self_sym_sizes: (40, 32, 256)"]
+	2167519476272 -> 2167519815776
+	2167519815440 -> 2167519815392
+	2167519815440 [label=TBackward0]
+	2167519815680 -> 2167519815440
+	2164499525904 [label="transformer_encoder.layers.3.moe.experts.0.net.0.weight
+ (1024, 256)" fillcolor=lightblue]
+	2164499525904 -> 2167519815680
+	2167519815680 [label=AccumulateGrad]
+	2167519815248 -> 2167519815152
+	2167519815248 [label=TBackward0]
+	2167519815920 -> 2167519815248
+	2164499524464 [label="transformer_encoder.layers.3.moe.experts.0.net.3.weight
+ (256, 1024)" fillcolor=lightblue]
+	2164499524464 -> 2167519815920
+	2167519815920 [label=AccumulateGrad]
+	2167519815104 -> 2167519814912
+	2167519815104 -> 2167519658304 [dir=none]
+	2167519658304 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519815104 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:       (1280, 1)"]
+	2167519815536 -> 2167519815104
+	2167519815536 -> 2167519882816 [dir=none]
+	2167519882816 [label="result
+ (1280, 1)" fillcolor=orange]
+	2167519815536 [label="SoftmaxBackward0
+----------------------
+dim   :     4294967295
+result: [saved tensor]"]
+	2167519815728 -> 2167519815536
+	2167519815728 -> 2167519658064 [dir=none]
+	2167519658064 [label="indices
+ (1280, 1)" fillcolor=orange]
+	2167519815728 [label="TopkBackward0
+------------------------------
+dim           :     4294967295
+indices       : [saved tensor]
+self_sym_sizes:      (1280, 8)"]
+	2167519815584 -> 2167519815728
+	2167519815584 -> 2167519559456 [dir=none]
+	2167519559456 [label="mat1
+ (1280, 256)" fillcolor=orange]
+	2167519815584 -> 2167519883056 [dir=none]
+	2167519883056 [label="mat2
+ (256, 8)" fillcolor=orange]
+	2167519815584 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :    (1280, 256)
+mat1_sym_strides:       (256, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :       (256, 8)
+mat2_sym_strides:       (1, 256)"]
+	2167519816016 -> 2167519815584
+	2162574818544 [label="transformer_encoder.layers.3.moe.gate.bias
+ (8)" fillcolor=lightblue]
+	2162574818544 -> 2167519816016
+	2167519816016 [label=AccumulateGrad]
+	2167519815776 -> 2167519815584
+	2167519816064 -> 2167519815584
+	2167519816064 [label=TBackward0]
+	2167519816304 -> 2167519816064
+	2162574813424 [label="transformer_encoder.layers.3.moe.gate.weight
+ (8, 256)" fillcolor=lightblue]
+	2162574813424 -> 2167519816304
+	2167519816304 [label=AccumulateGrad]
+	2167519814624 -> 2167519812944
+	2167519814624 -> 2167519658944 [dir=none]
+	2167519658944 [label="other
+ (70, 1)" fillcolor=orange]
+	2167519814624 -> 2167519659024 [dir=none]
+	2167519659024 [label="self
+ (70, 256)" fillcolor=orange]
+	2167519814624 [label="MulBackward0
+---------------------
+other: [saved tensor]
+self : [saved tensor]"]
+	2167519815872 -> 2167519814624
+	2167519815872 -> 2167519659104 [dir=none]
+	2167519659104 [label="mat1
+ (70, 1024)" fillcolor=orange]
+	2167519815872 -> 2167519883856 [dir=none]
+	2167519883856 [label="mat2
+ (1024, 256)" fillcolor=orange]
+	2167519815872 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :     (70, 1024)
+mat1_sym_strides:      (1024, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (1024, 256)
+mat2_sym_strides:      (1, 1024)"]
+	2167519816160 -> 2167519815872
+	2164499524224 [label="transformer_encoder.layers.3.moe.experts.1.net.3.bias
+ (256)" fillcolor=lightblue]
+	2164499524224 -> 2167519816160
+	2167519816160 [label=AccumulateGrad]
+	2167519815968 -> 2167519815872
+	2167519815968 -> 2167519884416 [dir=none]
+	2167519884416 [label="result
+ (70, 1024)" fillcolor=orange]
+	2167519815968 [label="ReluBackward0
+----------------------
+result: [saved tensor]"]
+	2167519816256 -> 2167519815968
+	2167519816256 -> 2167519658864 [dir=none]
+	2167519658864 [label="mat1
+ (70, 256)" fillcolor=orange]
+	2167519816256 -> 2167519884656 [dir=none]
+	2167519884656 [label="mat2
+ (256, 1024)" fillcolor=orange]
+	2167519816256 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :      (70, 256)
+mat1_sym_strides:       (256, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (256, 1024)
+mat2_sym_strides:       (1, 256)"]
+	2167519815824 -> 2167519816256
+	2164499524384 [label="transformer_encoder.layers.3.moe.experts.1.net.0.bias
+ (1024)" fillcolor=lightblue]
+	2164499524384 -> 2167519815824
+	2167519815824 [label=AccumulateGrad]
+	2167519815296 -> 2167519816256
+	2167519815296 -> 2167519658784 [dir=none]
+	2167519658784 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519815296 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:     (1280, 256)"]
+	2167519815776 -> 2167519815296
+	2167519816208 -> 2167519816256
+	2167519816208 [label=TBackward0]
+	2167519816544 -> 2167519816208
+	2164499524304 [label="transformer_encoder.layers.3.moe.experts.1.net.0.weight
+ (1024, 256)" fillcolor=lightblue]
+	2164499524304 -> 2167519816544
+	2167519816544 [label=AccumulateGrad]
+	2167519815632 -> 2167519815872
+	2167519815632 [label=TBackward0]
+	2167519816640 -> 2167519815632
+	2164499523904 [label="transformer_encoder.layers.3.moe.experts.1.net.3.weight
+ (256, 1024)" fillcolor=lightblue]
+	2164499523904 -> 2167519816640
+	2167519816640 [label=AccumulateGrad]
+	2167519814960 -> 2167519814624
+	2167519814960 -> 2167519658784 [dir=none]
+	2167519658784 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519814960 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:       (1280, 1)"]
+	2167519815536 -> 2167519814960
+	2167519814816 -> 2167519814768
+	2167519814816 -> 2167519659424 [dir=none]
+	2167519659424 [label="other
+ (120, 1)" fillcolor=orange]
+	2167519814816 -> 2167519659504 [dir=none]
+	2167519659504 [label="self
+ (120, 256)" fillcolor=orange]
+	2167519814816 [label="MulBackward0
+---------------------
+other: [saved tensor]
+self : [saved tensor]"]
+	2167519816352 -> 2167519814816
+	2167519816352 -> 2167519659584 [dir=none]
+	2167519659584 [label="mat1
+ (120, 1024)" fillcolor=orange]
+	2167519816352 -> 2167519886096 [dir=none]
+	2167519886096 [label="mat2
+ (1024, 256)" fillcolor=orange]
+	2167519816352 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :    (120, 1024)
+mat1_sym_strides:      (1024, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (1024, 256)
+mat2_sym_strides:      (1, 1024)"]
+	2167519816736 -> 2167519816352
+	2164499523664 [label="transformer_encoder.layers.3.moe.experts.2.net.3.bias
+ (256)" fillcolor=lightblue]
+	2164499523664 -> 2167519816736
+	2167519816736 [label=AccumulateGrad]
+	2167519816688 -> 2167519816352
+	2167519816688 -> 2167519886576 [dir=none]
+	2167519886576 [label="result
+ (120, 1024)" fillcolor=orange]
+	2167519816688 [label="ReluBackward0
+----------------------
+result: [saved tensor]"]
+	2167519816112 -> 2167519816688
+	2167519816112 -> 2167519659344 [dir=none]
+	2167519659344 [label="mat1
+ (120, 256)" fillcolor=orange]
+	2167519816112 -> 2167519886816 [dir=none]
+	2167519886816 [label="mat2
+ (256, 1024)" fillcolor=orange]
+	2167519816112 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :     (120, 256)
+mat1_sym_strides:       (256, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (256, 1024)
+mat2_sym_strides:       (1, 256)"]
+	2167519816496 -> 2167519816112
+	2164499523824 [label="transformer_encoder.layers.3.moe.experts.2.net.0.bias
+ (1024)" fillcolor=lightblue]
+	2164499523824 -> 2167519816496
+	2167519816496 [label=AccumulateGrad]
+	2167519816784 -> 2167519816112
+	2167519816784 -> 2167519659264 [dir=none]
+	2167519659264 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519816784 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:     (1280, 256)"]
+	2167519815776 -> 2167519816784
+	2167519816400 -> 2167519816112
+	2167519816400 [label=TBackward0]
+	2167519817024 -> 2167519816400
+	2164499523744 [label="transformer_encoder.layers.3.moe.experts.2.net.0.weight
+ (1024, 256)" fillcolor=lightblue]
+	2164499523744 -> 2167519817024
+	2167519817024 [label=AccumulateGrad]
+	2167519816592 -> 2167519816352
+	2167519816592 [label=TBackward0]
+	2167519817120 -> 2167519816592
+	2164499523584 [label="transformer_encoder.layers.3.moe.experts.2.net.3.weight
+ (256, 1024)" fillcolor=lightblue]
+	2164499523584 -> 2167519817120
+	2167519817120 [label=AccumulateGrad]
+	2167519815008 -> 2167519814816
+	2167519815008 -> 2167519659264 [dir=none]
+	2167519659264 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519815008 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:       (1280, 1)"]
+	2167519815536 -> 2167519815008
+	2167519814336 -> 2167519813952
+	2167519814336 -> 2167519659904 [dir=none]
+	2167519659904 [label="other
+ (212, 1)" fillcolor=orange]
+	2167519814336 -> 2167519659984 [dir=none]
+	2167519659984 [label="self
+ (212, 256)" fillcolor=orange]
+	2167519814336 [label="MulBackward0
+---------------------
+other: [saved tensor]
+self : [saved tensor]"]
+	2167519816832 -> 2167519814336
+	2167519816832 -> 2167519660064 [dir=none]
+	2167519660064 [label="mat1
+ (212, 1024)" fillcolor=orange]
+	2167519816832 -> 2167519921088 [dir=none]
+	2167519921088 [label="mat2
+ (1024, 256)" fillcolor=orange]
+	2167519816832 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :    (212, 1024)
+mat1_sym_strides:      (1024, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (1024, 256)
+mat2_sym_strides:      (1, 1024)"]
+	2167519817216 -> 2167519816832
+	2164499523344 [label="transformer_encoder.layers.3.moe.experts.3.net.3.bias
+ (256)" fillcolor=lightblue]
+	2164499523344 -> 2167519817216
+	2167519817216 [label=AccumulateGrad]
+	2167519817168 -> 2167519816832
+	2167519817168 -> 2167519921568 [dir=none]
+	2167519921568 [label="result
+ (212, 1024)" fillcolor=orange]
+	2167519817168 [label="ReluBackward0
+----------------------
+result: [saved tensor]"]
+	2167519816880 -> 2167519817168
+	2167519816880 -> 2167519659824 [dir=none]
+	2167519659824 [label="mat1
+ (212, 256)" fillcolor=orange]
+	2167519816880 -> 2167519921808 [dir=none]
+	2167519921808 [label="mat2
+ (256, 1024)" fillcolor=orange]
+	2167519816880 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :     (212, 256)
+mat1_sym_strides:       (256, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (256, 1024)
+mat2_sym_strides:       (1, 256)"]
+	2167519816448 -> 2167519816880
+	2164499523504 [label="transformer_encoder.layers.3.moe.experts.3.net.0.bias
+ (1024)" fillcolor=lightblue]
+	2164499523504 -> 2167519816448
+	2167519816448 [label=AccumulateGrad]
+	2167519817264 -> 2167519816880
+	2167519817264 -> 2167519659744 [dir=none]
+	2167519659744 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519817264 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:     (1280, 256)"]
+	2167519815776 -> 2167519817264
+	2167519816976 -> 2167519816880
+	2167519816976 [label=TBackward0]
+	2167519817504 -> 2167519816976
+	2164499523424 [label="transformer_encoder.layers.3.moe.experts.3.net.0.weight
+ (1024, 256)" fillcolor=lightblue]
+	2164499523424 -> 2167519817504
+	2167519817504 [label=AccumulateGrad]
+	2167519817072 -> 2167519816832
+	2167519817072 [label=TBackward0]
+	2167519817600 -> 2167519817072
+	2164499523264 [label="transformer_encoder.layers.3.moe.experts.3.net.3.weight
+ (256, 1024)" fillcolor=lightblue]
+	2164499523264 -> 2167519817600
+	2167519817600 [label=AccumulateGrad]
+	2167519814864 -> 2167519814336
+	2167519814864 -> 2167519659744 [dir=none]
+	2167519659744 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519814864 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:       (1280, 1)"]
+	2167519815536 -> 2167519814864
+	2167519812800 -> 2167519813040
+	2167519812800 -> 2167519660384 [dir=none]
+	2167519660384 [label="other
+ (64, 1)" fillcolor=orange]
+	2167519812800 -> 2167519660464 [dir=none]
+	2167519660464 [label="self
+ (64, 256)" fillcolor=orange]
+	2167519812800 [label="MulBackward0
+---------------------
+other: [saved tensor]
+self : [saved tensor]"]
+	2167519817312 -> 2167519812800
+	2167519817312 -> 2167519660544 [dir=none]
+	2167519660544 [label="mat1
+ (64, 1024)" fillcolor=orange]
+	2167519817312 -> 2167519923248 [dir=none]
+	2167519923248 [label="mat2
+ (1024, 256)" fillcolor=orange]
+	2167519817312 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :     (64, 1024)
+mat1_sym_strides:      (1024, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (1024, 256)
+mat2_sym_strides:      (1, 1024)"]
+	2167519817696 -> 2167519817312
+	2164499523024 [label="transformer_encoder.layers.3.moe.experts.4.net.3.bias
+ (256)" fillcolor=lightblue]
+	2164499523024 -> 2167519817696
+	2167519817696 [label=AccumulateGrad]
+	2167519817408 -> 2167519817312
+	2167519817408 -> 2167519923728 [dir=none]
+	2167519923728 [label="result
+ (64, 1024)" fillcolor=orange]
+	2167519817408 [label="ReluBackward0
+----------------------
+result: [saved tensor]"]
+	2167519817360 -> 2167519817408
+	2167519817360 -> 2167519660304 [dir=none]
+	2167519660304 [label="mat1
+ (64, 256)" fillcolor=orange]
+	2167519817360 -> 2167519923968 [dir=none]
+	2167519923968 [label="mat2
+ (256, 1024)" fillcolor=orange]
+	2167519817360 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :      (64, 256)
+mat1_sym_strides:       (256, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (256, 1024)
+mat2_sym_strides:       (1, 256)"]
+	2167519817648 -> 2167519817360
+	2164499523184 [label="transformer_encoder.layers.3.moe.experts.4.net.0.bias
+ (1024)" fillcolor=lightblue]
+	2164499523184 -> 2167519817648
+	2167519817648 [label=AccumulateGrad]
+	2167519817744 -> 2167519817360
+	2167519817744 -> 2167519660224 [dir=none]
+	2167519660224 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519817744 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:     (1280, 256)"]
+	2167519815776 -> 2167519817744
+	2167519817456 -> 2167519817360
+	2167519817456 [label=TBackward0]
+	2167519817984 -> 2167519817456
+	2164499523104 [label="transformer_encoder.layers.3.moe.experts.4.net.0.weight
+ (1024, 256)" fillcolor=lightblue]
+	2164499523104 -> 2167519817984
+	2167519817984 [label=AccumulateGrad]
+	2167519817552 -> 2167519817312
+	2167519817552 [label=TBackward0]
+	2167519818080 -> 2167519817552
+	2164499522944 [label="transformer_encoder.layers.3.moe.experts.4.net.3.weight
+ (256, 1024)" fillcolor=lightblue]
+	2164499522944 -> 2167519818080
+	2167519818080 [label=AccumulateGrad]
+	2167519814720 -> 2167519812800
+	2167519814720 -> 2167519660224 [dir=none]
+	2167519660224 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519814720 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:       (1280, 1)"]
+	2167519815536 -> 2167519814720
+	2167519812992 -> 2167519805984
+	2167519812992 -> 2167519660864 [dir=none]
+	2167519660864 [label="other
+ (273, 1)" fillcolor=orange]
+	2167519812992 -> 2167519660944 [dir=none]
+	2167519660944 [label="self
+ (273, 256)" fillcolor=orange]
+	2167519812992 [label="MulBackward0
+---------------------
+other: [saved tensor]
+self : [saved tensor]"]
+	2167519817792 -> 2167519812992
+	2167519817792 -> 2167519661024 [dir=none]
+	2167519661024 [label="mat1
+ (273, 1024)" fillcolor=orange]
+	2167519817792 -> 2167519925408 [dir=none]
+	2167519925408 [label="mat2
+ (1024, 256)" fillcolor=orange]
+	2167519817792 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :    (273, 1024)
+mat1_sym_strides:      (1024, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (1024, 256)
+mat2_sym_strides:      (1, 1024)"]
+	2167519818176 -> 2167519817792
+	2164499522704 [label="transformer_encoder.layers.3.moe.experts.5.net.3.bias
+ (256)" fillcolor=lightblue]
+	2164499522704 -> 2167519818176
+	2167519818176 [label=AccumulateGrad]
+	2167519818128 -> 2167519817792
+	2167519818128 -> 2167519925888 [dir=none]
+	2167519925888 [label="result
+ (273, 1024)" fillcolor=orange]
+	2167519818128 [label="ReluBackward0
+----------------------
+result: [saved tensor]"]
+	2167519817840 -> 2167519818128
+	2167519817840 -> 2167519660784 [dir=none]
+	2167519660784 [label="mat1
+ (273, 256)" fillcolor=orange]
+	2167519817840 -> 2167519926128 [dir=none]
+	2167519926128 [label="mat2
+ (256, 1024)" fillcolor=orange]
+	2167519817840 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :     (273, 256)
+mat1_sym_strides:       (256, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (256, 1024)
+mat2_sym_strides:       (1, 256)"]
+	2167519817936 -> 2167519817840
+	2164499522864 [label="transformer_encoder.layers.3.moe.experts.5.net.0.bias
+ (1024)" fillcolor=lightblue]
+	2164499522864 -> 2167519817936
+	2167519817936 [label=AccumulateGrad]
+	2167519818224 -> 2167519817840
+	2167519818224 -> 2167519660704 [dir=none]
+	2167519660704 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519818224 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:     (1280, 256)"]
+	2167519815776 -> 2167519818224
+	2167519816928 -> 2167519817840
+	2167519816928 [label=TBackward0]
+	2167519818464 -> 2167519816928
+	2164499522784 [label="transformer_encoder.layers.3.moe.experts.5.net.0.weight
+ (1024, 256)" fillcolor=lightblue]
+	2164499522784 -> 2167519818464
+	2167519818464 [label=AccumulateGrad]
+	2167519818032 -> 2167519817792
+	2167519818032 [label=TBackward0]
+	2167519818560 -> 2167519818032
+	2164499522624 [label="transformer_encoder.layers.3.moe.experts.5.net.3.weight
+ (256, 1024)" fillcolor=lightblue]
+	2164499522624 -> 2167519818560
+	2167519818560 [label=AccumulateGrad]
+	2167519814480 -> 2167519812992
+	2167519814480 -> 2167519660704 [dir=none]
+	2167519660704 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519814480 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:       (1280, 1)"]
+	2167519815536 -> 2167519814480
+	2167519813328 -> 2167519476464
+	2167519813328 -> 2167519661344 [dir=none]
+	2167519661344 [label="other
+ (167, 1)" fillcolor=orange]
+	2167519813328 -> 2167519661424 [dir=none]
+	2167519661424 [label="self
+ (167, 256)" fillcolor=orange]
+	2167519813328 [label="MulBackward0
+---------------------
+other: [saved tensor]
+self : [saved tensor]"]
+	2167519818272 -> 2167519813328
+	2167519818272 -> 2167519661504 [dir=none]
+	2167519661504 [label="mat1
+ (167, 1024)" fillcolor=orange]
+	2167519818272 -> 2167519927568 [dir=none]
+	2167519927568 [label="mat2
+ (1024, 256)" fillcolor=orange]
+	2167519818272 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :    (167, 1024)
+mat1_sym_strides:      (1024, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (1024, 256)
+mat2_sym_strides:      (1, 1024)"]
+	2167519818656 -> 2167519818272
+	2164499522384 [label="transformer_encoder.layers.3.moe.experts.6.net.3.bias
+ (256)" fillcolor=lightblue]
+	2164499522384 -> 2167519818656
+	2167519818656 [label=AccumulateGrad]
+	2167519818608 -> 2167519818272
+	2167519818608 -> 2167519928048 [dir=none]
+	2167519928048 [label="result
+ (167, 1024)" fillcolor=orange]
+	2167519818608 [label="ReluBackward0
+----------------------
+result: [saved tensor]"]
+	2167519818320 -> 2167519818608
+	2167519818320 -> 2167519661264 [dir=none]
+	2167519661264 [label="mat1
+ (167, 256)" fillcolor=orange]
+	2167519818320 -> 2167519928288 [dir=none]
+	2167519928288 [label="mat2
+ (256, 1024)" fillcolor=orange]
+	2167519818320 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :     (167, 256)
+mat1_sym_strides:       (256, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (256, 1024)
+mat2_sym_strides:       (1, 256)"]
+	2167519817888 -> 2167519818320
+	2164499522544 [label="transformer_encoder.layers.3.moe.experts.6.net.0.bias
+ (1024)" fillcolor=lightblue]
+	2164499522544 -> 2167519817888
+	2167519817888 [label=AccumulateGrad]
+	2167519818704 -> 2167519818320
+	2167519818704 -> 2167519661184 [dir=none]
+	2167519661184 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519818704 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:     (1280, 256)"]
+	2167519815776 -> 2167519818704
+	2167519818416 -> 2167519818320
+	2167519818416 [label=TBackward0]
+	2167519818944 -> 2167519818416
+	2164499522464 [label="transformer_encoder.layers.3.moe.experts.6.net.0.weight
+ (1024, 256)" fillcolor=lightblue]
+	2164499522464 -> 2167519818944
+	2167519818944 [label=AccumulateGrad]
+	2167519818512 -> 2167519818272
+	2167519818512 [label=TBackward0]
+	2167519819040 -> 2167519818512
+	2164499522304 [label="transformer_encoder.layers.3.moe.experts.6.net.3.weight
+ (256, 1024)" fillcolor=lightblue]
+	2164499522304 -> 2167519819040
+	2167519819040 [label=AccumulateGrad]
+	2167519814240 -> 2167519813328
+	2167519814240 -> 2167519661184 [dir=none]
+	2167519661184 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519814240 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:       (1280, 1)"]
+	2167519815536 -> 2167519814240
+	2167519476416 -> 2167519476992
+	2167519476416 -> 2167519661824 [dir=none]
+	2167519661824 [label="other
+ (341, 1)" fillcolor=orange]
+	2167519476416 -> 2167519661904 [dir=none]
+	2167519661904 [label="self
+ (341, 256)" fillcolor=orange]
+	2167519476416 [label="MulBackward0
+---------------------
+other: [saved tensor]
+self : [saved tensor]"]
+	2167519818752 -> 2167519476416
+	2167519818752 -> 2167519661984 [dir=none]
+	2167519661984 [label="mat1
+ (341, 1024)" fillcolor=orange]
+	2167519818752 -> 2167519929728 [dir=none]
+	2167519929728 [label="mat2
+ (1024, 256)" fillcolor=orange]
+	2167519818752 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :    (341, 1024)
+mat1_sym_strides:      (1024, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (1024, 256)
+mat2_sym_strides:      (1, 1024)"]
+	2167519819136 -> 2167519818752
+	2164499522064 [label="transformer_encoder.layers.3.moe.experts.7.net.3.bias
+ (256)" fillcolor=lightblue]
+	2164499522064 -> 2167519819136
+	2167519819136 [label=AccumulateGrad]
+	2167519819088 -> 2167519818752
+	2167519819088 -> 2167519930208 [dir=none]
+	2167519930208 [label="result
+ (341, 1024)" fillcolor=orange]
+	2167519819088 [label="ReluBackward0
+----------------------
+result: [saved tensor]"]
+	2167519818800 -> 2167519819088
+	2167519818800 -> 2167519661744 [dir=none]
+	2167519661744 [label="mat1
+ (341, 256)" fillcolor=orange]
+	2167519818800 -> 2167519930448 [dir=none]
+	2167519930448 [label="mat2
+ (256, 1024)" fillcolor=orange]
+	2167519818800 [label="AddmmBackward0
+--------------------------------
+alpha           :              1
+beta            :              1
+mat1            : [saved tensor]
+mat1_sym_sizes  :     (341, 256)
+mat1_sym_strides:       (256, 1)
+mat2            : [saved tensor]
+mat2_sym_sizes  :    (256, 1024)
+mat2_sym_strides:       (1, 256)"]
+	2167519818368 -> 2167519818800
+	2164499522224 [label="transformer_encoder.layers.3.moe.experts.7.net.0.bias
+ (1024)" fillcolor=lightblue]
+	2164499522224 -> 2167519818368
+	2167519818368 [label=AccumulateGrad]
+	2167519819184 -> 2167519818800
+	2167519819184 -> 2167519661664 [dir=none]
+	2167519661664 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519819184 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:     (1280, 256)"]
+	2167519815776 -> 2167519819184
+	2167519818896 -> 2167519818800
+	2167519818896 [label=TBackward0]
+	2167519819424 -> 2167519818896
+	2164499522144 [label="transformer_encoder.layers.3.moe.experts.7.net.0.weight
+ (1024, 256)" fillcolor=lightblue]
+	2164499522144 -> 2167519819424
+	2167519819424 [label=AccumulateGrad]
+	2167519818992 -> 2167519818752
+	2167519818992 [label=TBackward0]
+	2167519819520 -> 2167519818992
+	2164499521984 [label="transformer_encoder.layers.3.moe.experts.7.net.3.weight
+ (256, 1024)" fillcolor=lightblue]
+	2164499521984 -> 2167519819520
+	2167519819520 [label=AccumulateGrad]
+	2167519813184 -> 2167519476416
+	2167519813184 -> 2167519661664 [dir=none]
+	2167519661664 [label="indices[0]
+ (1280)" fillcolor=orange]
+	2167519813184 [label="IndexBackward0
+-------------------------------
+indices       : [saved tensors]
+self_sym_sizes:       (1280, 1)"]
+	2167519815536 -> 2167519813184
+	2167519467824 -> 2167519475792
+	2162574812704 [label="transformer_encoder.layers.3.norm2.weight
+ (256)" fillcolor=lightblue]
+	2162574812704 -> 2167519467824
+	2167519467824 [label=AccumulateGrad]
+	2167519476128 -> 2167519475792
+	2162574803344 [label="transformer_encoder.layers.3.norm2.bias
+ (256)" fillcolor=lightblue]
+	2162574803344 -> 2167519476128
+	2167519476128 [label=AccumulateGrad]
+	2167519475888 -> 2167519471952
+	2167519475648 -> 2167519475504
+	2162643994416 [label="transformer_norm.weight
+ (256)" fillcolor=lightblue]
+	2162643994416 -> 2167519475648
+	2167519475648 [label=AccumulateGrad]
+	2167519475696 -> 2167519475504
+	2162574817184 [label="transformer_norm.bias
+ (256)" fillcolor=lightblue]
+	2162574817184 -> 2167519475696
+	2167519475696 [label=AccumulateGrad]
+	2167519475264 -> 2167419054560
+	2167519475264 [label=TBackward0]
+	2167519476512 -> 2167519475264
+	2162574816944 [label="classifier.weight
+ (19, 256)" fillcolor=lightblue]
+	2162574816944 -> 2167519476512
+	2167519476512 [label=AccumulateGrad]
+	2167419054560 -> 2167519550176
+}
